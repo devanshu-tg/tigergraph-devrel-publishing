@@ -5,10 +5,11 @@ title: "FraudGraph (GraphRAG-powered Financial Fraud Detection System)"
 round: "Round 1, Round 2"
 repo_url: "https://github.com/neeti26/GraphRag/tree/round2"
 demo_url: "https://graphrag-lime.vercel.app/"
+live_url: "https://graphrag-lime.vercel.app/"
 placement: "Finalist – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:38:11+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 FraudGraph is an intelligent graph-based Retrieval-Augmented Generation (GraphRAG) application designed to expose hidden networks of financial fraud. Unlike traditional vector databases that search for isolated text fragments, FraudGraph maps complex relational networks—connecting identities, transaction footprints, shared device tokens, and bank accounts into a structured knowledge graph. By grouping closely linked entities into structured "communities," the system uses a hybrid search strategy to instantly evaluate both specific local transactions and broad global fraud ring patterns. It then passes this enriched, deeply interconnected context to an LLM, generating highly accurate, hallucination-free, and natural-language risk intelligence reports for fraud investigators.

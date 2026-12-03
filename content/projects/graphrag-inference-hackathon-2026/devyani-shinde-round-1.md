@@ -5,10 +5,11 @@ title: "Quantum GraphRAG Benchmark"
 round: "Round 1"
 repo_url: "https://github.com/Mscomplex27/QueryTheQuantum"
 demo_url: "https://drive.google.com/file/d/1Iw8iBY6thlY98pkROUYMSX8MBKpjKf5E/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

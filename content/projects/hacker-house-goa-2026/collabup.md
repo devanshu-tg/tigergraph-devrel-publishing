@@ -5,10 +5,11 @@ title: "Hacker House"
 round: null
 repo_url: "https://github.com/r-rishit27/hacker_house/tree/sentinel-v2"
 demo_url: "https://drive.google.com/file/d/1GlhpFh7QyIQZARrKJdgrY0J3PJpISfM0/view?usp=sharing"
+live_url: "https://hackerhouse.collabup.co.in/"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

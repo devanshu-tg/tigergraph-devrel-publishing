@@ -5,10 +5,11 @@ title: "CineGraphAI - GraphRAG Entertainment Intelligence Benchmark System"
 round: "Round 1"
 repo_url: "https://github.com/Keerrthanahey/GraphRAG-Entertainment-Intelligence"
 demo_url: "https://drive.google.com/file/d/1zahjVrJSeDfxp_oNMuJs3F35W9sX9SEM/view?usp=sharing"
+live_url: "https://cinegraphai.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An AI-powered benchmarking platform designed to compare and analyze multiple Retrieval-Augmented Generation (RAG) architectures for entertainment and movie intelligence applications.

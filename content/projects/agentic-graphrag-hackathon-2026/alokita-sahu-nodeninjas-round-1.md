@@ -5,10 +5,11 @@ title: "NodeNinjas – Intelligent GraphRAG & Agentic AI Knowledge Engine"
 round: "Round 1"
 repo_url: "https://github.com/Alokita004/Ninja-Nodes"
 demo_url: "https://www.linkedin.com/feed/update/urn:li:activity:7513620452288942081/"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 NodeNinjas is an intelligent question-answering and knowledge discovery platform that combines Vector RAG, Hybrid GraphRAG, and Agentic GraphRAG to deliver accurate, explainable, and evidence-grounded answers. The system ingests and chunks documents, generates embeddings, and builds a connected knowledge graph using TigerGraph Savanna.

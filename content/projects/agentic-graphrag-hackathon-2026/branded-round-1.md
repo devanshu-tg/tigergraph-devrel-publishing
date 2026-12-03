@@ -5,10 +5,11 @@ title: "TigerGraph_hackathon"
 round: "Round 1"
 repo_url: "https://github.com/satymishra/TigerGraph_hackathon"
 demo_url: "https://screenrec.com/share/rjMJqkLAdc"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A system that answers questions about Olympic events using three different retrieval architectures RAG, GraphRAG, and Agentic GraphRAG benchmarked head-to-head on 100 evaluation questions, with a full web interface that lets you run live queries and watch each pipeline reason through the answer in real time.

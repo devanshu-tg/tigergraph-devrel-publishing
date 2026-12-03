@@ -5,10 +5,11 @@ title: "Agentic GraphRAG with Epistemic Entropy Reduction & Agentic Value Index 
 round: "Round 1"
 repo_url: "https://github.com/Arkz-Deepak/agentic-graphrag-tigergraph"
 demo_url: "https://drive.google.com/file/d/1azQF5oxH5lElt8yySNvrHtyyLkYxT_bi/view?usp=sharing"
+live_url: "https://agentic-graphrag-tigergraph.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A high-performance Agentic GraphRAG framework engineered to solve the multi-hop, temporal, and aggregation limits

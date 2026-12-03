@@ -5,10 +5,11 @@ title: "Agentic GraphRAG with Value-of-Information (VoI) Routing"
 round: "Round 1"
 repo_url: "https://github.com/manidweep1306/TigerGraph"
 demo_url: "https://drive.google.com/file/d/1E-Ypng0s5K4rLGHtLrVBBWL26y61DJpr/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An end-to-end question answering system built using TigerGraph, LangGraph, and Google Gemini to tackle complex and multi-step questions over Olympic history.

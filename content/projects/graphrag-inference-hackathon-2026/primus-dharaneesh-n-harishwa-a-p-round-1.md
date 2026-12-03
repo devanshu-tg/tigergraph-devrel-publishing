@@ -5,10 +5,11 @@ title: "MedGraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/dharaneeshexe-web/MEDGRAPH-TIGERGRAPH.git"
 demo_url: "https://drive.google.com/drive/folders/1USiLUmx9v9a_HLuaNZmgOriEGdT8LDQL?usp=sharing"
+live_url: "https://dharaneeshexe-web.github.io/MEDGRAPH-TIGERGRAPH/dashboard.html"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Project Title: MedGraph RAG — GraphRAG-Powered Biomedical Question Answering over PubMed

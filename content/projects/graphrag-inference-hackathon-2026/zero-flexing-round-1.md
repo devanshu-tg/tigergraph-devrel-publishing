@@ -5,10 +5,11 @@ title: "PostMortemIQ: GraphRAG-Powered Root Cause Analysis Engine"
 round: "Round 1"
 repo_url: "https://github.com/Shxam/GraphRAG_"
 demo_url: "https://github.com/Shxam/GraphRAG_"
+live_url: "https://graphrag-mfny3cigflqsnn9q8rntv2.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Project Description

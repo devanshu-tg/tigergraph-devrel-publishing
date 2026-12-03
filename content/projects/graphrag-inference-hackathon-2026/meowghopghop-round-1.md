@@ -5,10 +5,11 @@ title: "Shadow Network Intelligence"
 round: "Round 1"
 repo_url: "https://github.com/Tuhin-void/shadow-network-intelligence"
 demo_url: "https://www.youtube.com/watch?v=BRMAOS3GPyM"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:42+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Shadow Network Intelligence — Graph-Native Financial Investigation & Retrieval Intelligence Platform

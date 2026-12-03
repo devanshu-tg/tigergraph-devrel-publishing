@@ -76,6 +76,7 @@ export const projectSchema = z
     round: text.nullable().default(null), // site-only, e.g. "Round 2"; not sent to DevHub
     repo_url: absoluteUrl,
     demo_url: absoluteUrl.nullable().default(null),
+    live_url: absoluteUrl.nullable().default(null), // the running app; demo_url is usually a recording
     placement: text.nullable().default(null),
     prize: text.nullable().default(null),
     image_url: image.nullable().default(null),

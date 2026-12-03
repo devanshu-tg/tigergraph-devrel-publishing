@@ -5,10 +5,11 @@ title: "Beyond the First Answer: Comparing RAG, GraphRAG and Agentic GraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/ruchita17697/graphrag"
 demo_url: "https://drive.google.com/file/d/11kn1NNcl2XxEFxlLn4P49qydZufVvVxe/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Compared and evaluated RAG, GraphRAG, and Agentic GraphRAG on the same benchmark questions to understand when simple retrieval is sufficient and when a question requires multi-step investigation.

@@ -5,10 +5,11 @@ title: "Safewalk"
 round: null
 repo_url: "https://github.com/sumithkumar2239-cyber/Safewalk"
 demo_url: "https://drive.google.com/file/d/14oP-tccLv_6K80u5n8QinNHgDFALW1q6/view"
+live_url: "https://studio--studio-1132221135-28f94.us-central1.hosted.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:51+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

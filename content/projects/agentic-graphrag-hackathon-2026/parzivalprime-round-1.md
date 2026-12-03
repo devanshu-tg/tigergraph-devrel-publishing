@@ -5,10 +5,11 @@ title: "Agentic-Ping"
 round: "Round 1"
 repo_url: "https://github.com/PARZIVALPRIME/agentic-ping/tree/submission2"
 demo_url: "https://drive.google.com/file/d/1a7sFdrQ6DB5AjON2joVIOQsDIl8z0zqV/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A system that compares RAG, GraphRAG, and LLM-driven Agentic GraphRAG using adaptive retrieval, TigerGraph/local graph evidence, citations, traces, and accuracy-cost evaluation.

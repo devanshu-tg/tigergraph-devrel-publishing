@@ -5,10 +5,11 @@ title: "Does Graph Beat Tokens? Engineering a GraphRAG Benchmark on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/kamisettysba2027-source/graphrag-inference-hackathon"
 demo_url: "https://drive.google.com/file/d/1yL5RCSt0i4JRJlkG7enpf8vH-7huqutd/view?usp=sharing"
+live_url: "https://graphrag-inference-hackathon-pdtqvncbcctvdlqsacqlkr.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

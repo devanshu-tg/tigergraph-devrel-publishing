@@ -5,10 +5,11 @@ title: "GRAPHRAG INTELLIGENCE DASHBOARD"
 round: "Round 1"
 repo_url: "https://github.com/YaramatiTeja/graphrag-inference-dashboard"
 demo_url: "https://drive.google.com/file/d/1_7feF69wGxmJ_Ce0ncsYaWVLzb7Osj-y/view?usp=sharing"
+live_url: "https://graphrag-inference-dashboard-usxasvjjzrnwx9vj7ukb2i.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

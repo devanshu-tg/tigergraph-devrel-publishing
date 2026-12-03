@@ -5,10 +5,11 @@ title: "graphrag"
 round: "Round 1"
 repo_url: "https://github.com/antcybersec/graph_rag"
 demo_url: "https://drive.google.com/file/d/1DkQj3Vb1Hhd6xL8OORu6UzQ6X8H_7wM2/view?usp=sharing"
+live_url: "https://graphrag-c.streamlit.app/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

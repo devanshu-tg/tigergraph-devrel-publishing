@@ -5,10 +5,11 @@ title: "Financial Intelligence: A 3-Tier GraphRAG Benchmarking Suite"
 round: "Round 2"
 repo_url: "https://github.com/abhinay-codes/TigerGraph-100M-"
 demo_url: "https://drive.google.com/drive/folders/1fN4fXuIqFd93WDjIRqCeRSaGTtOmf_NQ?usp=sharing"
+live_url: "https://abhinaycodes-graphrag-backend.hf.space"
 placement: "Finalist – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Traditional Retrieval-Augmented Generation (RAG) relies on flat vector similarity, which completely fails when tasked with answering complex, multi-hop financial queries.

@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark: Smarter, Faster, Cheaper LLM Inference"
 round: "Round 1"
 repo_url: "https://github.com/KalaiScript/GraphRAG-Inference-Hackathon.git"
 demo_url: null
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Our project demonstrates how GraphRAG a graph-augmented retrieval system, significantly improves large language model (LLM) inference compared to traditional approaches. We built three side-by-side pipelines to answer the same questions on the same dataset

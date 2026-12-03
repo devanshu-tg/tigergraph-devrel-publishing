@@ -5,10 +5,11 @@ title: "Resilience.AI"
 round: null
 repo_url: "https://github.com/sundaramkasera/Resilience.AI"
 demo_url: "https://www.loom.com/share/3206ea5ca5f5417eb984c0b71958ab9c"
+live_url: null
 placement: "Winner"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

@@ -56,6 +56,7 @@ export function projectJson(p: Project) {
     description: p.description,
     repo_url: p.repo_url,
     demo_url: p.demo_url,
+    live_url: p.live_url,
     placement: p.placement,
     prize: p.prize,
     image_url: absolute(p.image_url),

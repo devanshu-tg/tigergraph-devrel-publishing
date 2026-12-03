@@ -5,10 +5,11 @@ title: "Agentic GraphRAG Hackathon"
 round: "Round 1"
 repo_url: "https://github.com/utgarg07-spec/TigerGraphHackathon"
 demo_url: "https://drive.google.com/file/d/1_6hm9Nlpyr2n9Bvvzym_RNq4fO2Fr9cz/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Agentic GraphRAG Hackathon: Some questions can be answered with a single retrieval step. But the hard ones require a system that can break the question apart, determine what to retrieve, evaluate the returned evidence, identify gaps, and continue investigating until it has sufficient evidence for an answer.

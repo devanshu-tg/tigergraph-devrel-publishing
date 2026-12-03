@@ -5,10 +5,11 @@ title: "Healthcare Project"
 round: null
 repo_url: "https://github.com/krishsharma1159-1159/healthcare-project/tree/main"
 demo_url: "https://drive.google.com/file/d/1UklfMcQeoCYs3eTy2VAoWjXQfB7x5WP6/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:52+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

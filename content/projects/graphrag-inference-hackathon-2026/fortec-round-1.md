@@ -5,10 +5,11 @@ title: "SavannaFlow"
 round: "Round 1"
 repo_url: "https://github.com/eres45/SavannaFlow"
 demo_url: "https://youtu.be/sCmWGvLQu60"
+live_url: "https://savannaflow.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

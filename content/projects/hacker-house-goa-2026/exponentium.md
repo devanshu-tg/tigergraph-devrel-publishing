@@ -5,10 +5,11 @@ title: "FraudGraph Investigator"
 round: null
 repo_url: "https://github.com/Sakibimam/FraudGraph-Investigator"
 demo_url: "https://www.youtube.com/watch?v=Cxw6vCJN0zw&t=11s"
+live_url: "https://fraudgraph-investigato.vercel.app/"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:46+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

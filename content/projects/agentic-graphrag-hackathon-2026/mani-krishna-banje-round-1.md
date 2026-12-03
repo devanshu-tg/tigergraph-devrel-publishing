@@ -5,10 +5,11 @@ title: "Local Hybrid GraphRAG using TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/manikrishna2004/RAG-TigerGraph"
 demo_url: "https://drive.google.com/drive/folders/1T3Nigp5Ow9EWWjSAjFaV8HiRE2R5WXgw?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Built a fully local GraphRAG system that combines TigerGraph knowledge-graph traversal, hybrid vector search, BM25, and BGE reranking, with Qwen2.5-7B-Instruct via Ollama for graph construction and grounded answer generation.

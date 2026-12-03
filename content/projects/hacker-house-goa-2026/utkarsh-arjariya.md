@@ -5,10 +5,11 @@ title: "FraudLoop TigerGraph HHGoa"
 round: null
 repo_url: "https://github.com/UtkarshArjariya/FraudLoop-TigerGraph-HHGoa"
 demo_url: "https://youtu.be/7LdXR1oO0Y4"
+live_url: "https://fraudloop.utkarsharjariya.dev"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:46+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

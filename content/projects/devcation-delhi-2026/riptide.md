@@ -5,10 +5,11 @@ title: "RAVEN"
 round: null
 repo_url: "https://github.com/Av1ralS1ngh/RAVEN"
 demo_url: "https://drive.google.com/drive/folders/1XS31x6kOyToKiYqiPoC7ERRBvmBp8d6J"
+live_url: "https://raven-1620.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

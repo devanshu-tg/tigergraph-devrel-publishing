@@ -5,10 +5,11 @@ title: "TokenNinja — GraphRAG Inference Optimizer"
 round: "Round 1, Round 2"
 repo_url: "https://github.com/Dhruvpandey1476/GraphRAG-Inference-Optimizer/"
 demo_url: "https://www.loom.com/share/44a10cc738c241f88463718c2f5a6b5b"
+live_url: "https://graph-rag-inference-optimizer.vercel.app/"
 placement: "Finalist – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:38:11+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A three-pipeline benchmark (LLM-Only vs. Basic RAG vs. GraphRAG) that proves knowledge graphs make LLM inference dramatically cheaper without losing quality. GraphRAG extracts entities from each query, performs a real 2-hop traversal over a TigerGraph knowledge graph built from the same arXiv corpus as the vector index, and feeds the LLM a dense entity-relationship subgraph instead of raw text chunks. Powered by Gemini 2.5 Flash, evaluated with LLM-as-a-Judge + BERTScore on 50 queries. Result: 91.5% fewer tokens and 84.9% lower cost than Basic RAG, with answer quality maintained (judge ≈8.2/10 across all three, GraphRAG highest on BERTScore) — and 100% of GraphRAG answers provably sourced from live TigerGraph traversals (0 fallbacks). Includes a live comparison dashboard, per-query TigerGraph provenance logging, and a fully reproducible benchmark.

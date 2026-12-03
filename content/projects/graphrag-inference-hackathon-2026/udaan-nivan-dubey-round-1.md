@@ -5,10 +5,11 @@ title: "JustiFile — AI-Powered FIR Legal Analyzer"
 round: "Round 1"
 repo_url: "https://github.com/AdarshGit2001/Justifile"
 demo_url: null
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 JustiFile is a Next.js 15 web application that uses GraphRAG on TigerGraph to help police officers and legal professionals draft accurate FIRs. It takes a natural language complaint description, extracts entities (accused, victim, location, weapon, injury, etc.), and recommends applicable IPC/BNS sections with confidence scores, reasoning, hop depth, and landmark judgments — all powered by multi-hop graph traversal over a 50,000+ node legal knowledge graph.

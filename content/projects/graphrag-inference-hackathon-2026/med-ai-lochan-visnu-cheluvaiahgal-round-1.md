@@ -5,10 +5,11 @@ title: "MED-AI: Tri-Pipeline GraphRAG Architecture"
 round: "Round 1"
 repo_url: "https://github.com/Lochan-Visnu/GraphRAG-Hackathon-MED-AI"
 demo_url: "https://drive.google.com/file/d/1eF7Ahm6laaiajQhQDBlMzY-m1IrczWZJ/view?usp=drivesdk"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 The core objective of this project is to prove a single thesis: Graphs make LLM inference faster, cheaper, and smarter than basic RAG alone. To demonstrate this, MED-AI engineered a concurrent, multi-threaded Tkinter dashboard that forces three distinct AI architectures to compete side-by-side on a massive medical dataset (2M+ tokens). The system tracks latency, token consumption, financial cost, and factual accuracy in real-time.

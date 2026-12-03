@@ -54,6 +54,7 @@ export default async function EventPage({ params }: Props) {
       html: toHtml(p.description),
       repo_url: p.repo_url,
       demo_url: p.demo_url,
+      live_url: p.live_url,
       placement: p.placement,
       tier: placementTier(p.placement),
     }));

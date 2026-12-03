@@ -5,10 +5,11 @@ title: "Mule Account Detect"
 round: null
 repo_url: "https://github.com/apurbaxx/mule-account-detect"
 demo_url: "https://vimeo.com/1180485521?share=copy&fl=sv&fe=ci"
+live_url: "https://mule-account-detect.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:51+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

@@ -5,10 +5,11 @@ title: "Redthread"
 round: null
 repo_url: "https://github.com/KunalSewal/redthread"
 demo_url: "https://drive.google.com/file/d/1DOsH30lh_01P5hcZlMjK-pBYPBfr04xK/view?usp=sharing"
+live_url: null
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

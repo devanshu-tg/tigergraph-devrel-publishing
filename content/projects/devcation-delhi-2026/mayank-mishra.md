@@ -5,10 +5,11 @@ title: "AIML 1 JS"
 round: null
 repo_url: "https://github.com/jasleen17-code/AIML-1_JS.git"
 demo_url: "https://gemini.google.com/share/47f71c487c8d"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

@@ -5,10 +5,11 @@ title: ". ArXiv Trend Analyzer"
 round: "Round 1"
 repo_url: "https://github.com/tej949/TigerGraph.git"
 demo_url: "https://github.com/tej949/TigerGraph.git"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A machine learning platform that tracks trending AI research topics from ArXiv and provides insights, summaries, and technology evolution analysis.

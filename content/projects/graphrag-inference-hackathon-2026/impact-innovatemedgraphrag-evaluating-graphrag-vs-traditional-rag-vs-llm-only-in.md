@@ -5,10 +5,11 @@ title: "MedGraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/Bilal2005seven/tiger_graph"
 demo_url: "https://drive.google.com/file/d/1sRYz2ZyXttVwD1Z_OSrkE5j6JseTVxl8/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:42+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 MedGraphRAG: Evaluating GraphRAG vs Traditional RAG vs LLM-Only in Healthcare Multi-Hop Reasoning

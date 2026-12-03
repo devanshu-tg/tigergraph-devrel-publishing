@@ -5,10 +5,11 @@ title: "Assay"
 round: null
 repo_url: "https://github.com/nikhilcherry/assay"
 demo_url: "https://x.com/nikhil45970527/status/2103179718103290325"
+live_url: "https://nikhilcherry.github.io/assay/"
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

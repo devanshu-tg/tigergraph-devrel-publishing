@@ -5,10 +5,11 @@ title: "GraphRAG Inference"
 round: "Round 1"
 repo_url: "https://github.com/tgnanditha/graphrag.git"
 demo_url: "https://www.loom.com/share/0d032aa0e11842388c5b46fd30c421ec"
+live_url: "https://graphrag-myxazdbf5fvofz3wgu8zud.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

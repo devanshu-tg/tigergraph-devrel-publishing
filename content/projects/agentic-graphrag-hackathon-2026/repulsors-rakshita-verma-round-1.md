@@ -5,10 +5,11 @@ title: "Agentic GraphRAG on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/repulsortechnologies-alt/agentic-graphrag"
 demo_url: "https://drive.google.com/file/d/1JqfAFDQ-Pusl1L2D-XGdNr3u1FXmCeLn/view?usp=drive_link"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An agentic investigation system that answers complex questions three ways — RAG, GraphRAG, and Agentic GraphRAG — and benchmarks exactly where each wins. The dataset is ~2,900 Olympic event documents; the graph runs live on TigerGraph Savanna (Event schema + GSQL query endpoints, loaded over REST).

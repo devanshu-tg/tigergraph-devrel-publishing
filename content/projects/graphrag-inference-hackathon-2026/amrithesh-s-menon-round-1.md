@@ -5,10 +5,11 @@ title: "EcoGraph AI: Enterprise GraphRAG for Global Regulatory Compliance"
 round: "Round 1, Round 2"
 repo_url: "https://github.com/im-Amrith/EcoGraph"
 demo_url: "https://drive.google.com/drive/folders/12rb9WS7206ftGKebtMNDoGQGkJJZRM2Q?usp=sharing"
+live_url: "https://eco-graph.vercel.app/"
 placement: "Finalist – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:38:11+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Modern hardware manufacturers must navigate a dense, overlapping web of global environmental regulations—from EU RoHS and REACH to California’s Proposition 65. When enterprise AI teams attempt to automate compliance tracking using standard Vector RAG, the architecture structurally fails. Vector engines treat legal frameworks as isolated text chunks, leading to severe retrieval fragmentation, massive context pollution, and an explosion in LLM prompt token costs when attempting to cross-reference multi-jurisdictional constraints.

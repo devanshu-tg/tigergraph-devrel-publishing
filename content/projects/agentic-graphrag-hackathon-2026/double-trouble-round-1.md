@@ -5,10 +5,11 @@ title: "Agentic GraphRAG ON TigerGraph: finding which question actually need an 
 round: "Round 1"
 repo_url: "https://github.com/harshvardhan0303/agentic-graphrag-tigergraph"
 demo_url: "https://drive.google.com/file/d/1czdMUl6Odbuoxx6-6ZB681DE1oKvWfhD/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

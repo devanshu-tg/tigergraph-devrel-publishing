@@ -5,10 +5,11 @@ title: "Tigergraph Fraud Agent"
 round: null
 repo_url: "https://github.com/adarshoff/tigergraph-fraud-agent"
 demo_url: "https://drive.google.com/file/d/1RW0DGkmAhJe9UGi244u27cCDNa8A3afG/view?usp=sharing"
+live_url: null
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

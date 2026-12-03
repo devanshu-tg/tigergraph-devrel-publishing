@@ -5,10 +5,11 @@ title: "Generalizable context optimization on SEC filings"
 round: "Round 3"
 repo_url: "https://github.com/knightwalker96/graphrag-round3-context-optimization"
 demo_url: "https://www.loom.com/share/6d584d06f7be42e28ac038fbc31b4503"
+live_url: "https://claude.ai/code/artifact/0815d998-a78a-4a0b-a06f-85670de44616"
 placement: "1st place – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

@@ -5,10 +5,11 @@ title: "GraphRAG vs Vector RAG: A Comparative Analysis Dashboard for E-Commerce 
 round: "Round 1"
 repo_url: "https://github.com/rzil-1/TG-GraphRAG-Hackathon"
 demo_url: "https://drive.google.com/file/d/1gUmdSdroDMtRIMVGZFJlXjAif5K8dpol/view?usp=drive_link"
+live_url: "https://tg-graphrag-hackathon-9rpddlaqnytwsepxcba3qz.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:42+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Project Summary

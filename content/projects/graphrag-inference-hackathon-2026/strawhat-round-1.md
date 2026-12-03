@@ -5,10 +5,11 @@ title: "RAG-Benchmark-lab"
 round: "Round 1"
 repo_url: "https://github.com/omprakash0702/RAG-Benchmark-lab/"
 demo_url: "https://drive.google.com/drive/folders/11vYsN3CBjFbhgjOfBa-aQTrrUszqDoKT?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 RAG-Benchmark-lab - Benchmarking LLM-only, Basic RAG, and GraphRAG pipelines for AML investigation using TigerGraph, ChromaDB, and GPT-4o-mini on 2M embedded transaction chunks.

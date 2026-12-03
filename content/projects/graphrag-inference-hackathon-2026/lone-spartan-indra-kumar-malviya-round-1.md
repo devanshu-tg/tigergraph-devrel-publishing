@@ -5,10 +5,11 @@ title: "Lone Spartan -GraphRAG: Token‑Efficient Threat Intelligence with Tiger
 round: "Round 1"
 repo_url: "https://github.com/Mohamedzuhair17/graphrag-insight"
 demo_url: "https://drive.google.com/file/d/1HP2rSuZNBIYsKb5RY0Xrx5Gw9UoP8U1y/view?usp=sharing"
+live_url: "https://graphrag-insight.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 "In the rapidly evolving world of cybersecurity, analyzing dense threat intelligence reports with massive LLMs is causing token consumption and inference costs to explode. Spartans-GraphRAG is a highly optimized, multi-pipeline benchmarking engine that proves the superiority of Graph-based Retrieval Augmented Generation. By leveraging TigerGraph's multi-hop reasoning capabilities alongside Llama 3.3 70B, our system maps complex cybersecurity entities (CVEs, Threat Actors, Mitigations) into a cohesive knowledge graph.

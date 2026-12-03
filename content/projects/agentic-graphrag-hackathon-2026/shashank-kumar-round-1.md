@@ -5,10 +5,11 @@ title: "GraphProbe-X"
 round: "Round 1"
 repo_url: "https://github.com/shashankkumar8/GraphProbe-X"
 demo_url: "https://github.com/shashankkumar8/GraphProbe-X"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphProbe-X is an evidence-driven Adaptive Agentic GraphRAG system built on TigerGraph that autonomously investigates complex questions using retrieval, graph traversal, document retrieval, aggregation, multi-hop reasoning, and evidence verification. It uses an Evidence Contract, Quote-Verified Evidence Ledger, Target-Aware Verification, and a hard stopping Governor to decide when further investigation is justified.

@@ -5,10 +5,11 @@ title: "GraphRAG vs Basic RAG: Benchmarking Token Efficiency with TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/mayank0030/graphrag_benchmark"
 demo_url: "https://drive.google.com/file/d/1fB2fNS6eARP4GozsMiTR5gzcH-H1ql_l/view?usp=drivesdk"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A benchmarking framework comparing LLM-only, Basic RAG, and TigerGraph GraphRAG pipelines using biomedical datasets, live query evaluation, token analysis, latency benchmarking, and BERTScore semantic similarity metrics.

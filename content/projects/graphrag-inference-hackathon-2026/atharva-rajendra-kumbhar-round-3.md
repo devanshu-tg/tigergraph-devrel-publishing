@@ -5,10 +5,11 @@ title: "FinGraph"
 round: "Round 3"
 repo_url: "https://github.com/atharva-kumbhar/FinGraph-AI.git"
 demo_url: "https://drive.google.com/file/d/1Ae9FZUKY9V1EnuF2Ch84PIv56L3T4-PS/view?usp=sharing"
+live_url: "https://huggingface.co/spaces/AtharvaRK07/MedGraph"
 placement: "Finalist – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 FinGraph - FinGraph solves the precision and reasoning challenges of enterprise financial analysis. Standard vector search (Basic RAG) can struggle with multi-document, multi-year, and multi-entity questions across SEC filings (10-K, 10-Q, 8-K, and DEF 14A).

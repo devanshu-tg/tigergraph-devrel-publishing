@@ -5,10 +5,11 @@ title: "GraphRAG IPL: Proving Graph-Based Retrieval Beats Basic RAG on Every Met
 round: "Round 1"
 repo_url: "https://github.com/AbdullahMustafa7/GraphRAG-IPL"
 demo_url: "https://www.loom.com/share/738e8fb43e984019a1363cf42dbcb8f8"
+live_url: "https://graphrag-ipl.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

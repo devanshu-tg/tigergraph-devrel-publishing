@@ -5,10 +5,11 @@ title: "Codecoach Studio"
 round: null
 repo_url: "https://github.com/Anonyx-Byte/codecoach-studio"
 demo_url: "https://drive.google.com/file/d/1U3Yp4q-VZXFQH5E0IQgotqddQTpBomhs/view?usp=sharing"
+live_url: "https://main.d8cqzw6o7lffj.amplifyapp.com"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:51+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

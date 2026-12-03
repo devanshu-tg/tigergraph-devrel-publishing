@@ -5,10 +5,11 @@ title: "TigerInvestigator"
 round: "Round 1"
 repo_url: "https://github.com/mukulpythondev/agentic-graphrag-benchmark"
 demo_url: "https://github.com/mukulpythondev/agentic-graphrag-benchmark"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 TigerInvestigator  : Autonomous Agentic GraphRAG system that dynamically investigates complex questions and benchmarks RAG, GraphRAG, and Agentic GraphRAG using TigerGraph and evidence-driven retrieval.

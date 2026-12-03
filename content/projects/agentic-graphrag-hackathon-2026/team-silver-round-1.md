@@ -5,10 +5,11 @@ title: "RAG vs GraphRAG vs Agentic GraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/abhinay-codes/agentic-graphrag-benchmark"
 demo_url: "https://drive.google.com/file/d/1jlUROCwL40iXUwtEV9FAIeWwKCCtHxyn/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A benchmark-driven comparison of Vector RAG, GraphRAG, and Agentic GraphRAG, evaluating answer quality, evidence grounding, retrieval efficiency, and agentic reasoning across 100 public questions + 50 hidden questions.

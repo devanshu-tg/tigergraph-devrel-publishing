@@ -5,10 +5,11 @@ title: "IPL GraphRAG Benchmark — Comparing LLM-Only, Basic RAG and GraphRAG on
 round: "Round 1"
 repo_url: "https://github.com/simrannsv/RAG"
 demo_url: null
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Built a 3-pipeline RAG benchmark system on 1 million tokens of IPL cricket data scraped from Wikipedia, as part of the TigerGraph GraphRAG Inference Hackathon.

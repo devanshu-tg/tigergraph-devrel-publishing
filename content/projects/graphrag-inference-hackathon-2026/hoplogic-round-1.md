@@ -5,10 +5,11 @@ title: "Biomedical GraphRAG Inference System: Benchmarking LLM-Only, Basic RAG, 
 round: "Round 1"
 repo_url: "https://github.com/SIDHANTH-S/graphrag-inference-system"
 demo_url: "https://drive.google.com/file/d/1CKCUYpRbdjh9qdTHKyu5V2V8J5c0lgRr/view?usp=sharing"
+live_url: "http://52.172.150.0:3000/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

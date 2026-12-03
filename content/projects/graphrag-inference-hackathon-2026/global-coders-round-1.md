@@ -5,10 +5,11 @@ title: "FinForensics (Money mulling fraud detection system using graph analysis 
 round: "Round 1"
 repo_url: "https://github.com/tejash2233/finforensics"
 demo_url: "https://www.linkedin.com/posts/tejash-agrawal-853817372_fintech-frauddetection-graphanalytics-ugcPost-7461424535087550464-s5-m?utm_source=social_share_send&utm_medium=ios_app&rcm=ACoAAFxQRP8BCD8gTZjhCts0e_AGJb-0zVQiDR0&utm_campaign=copy_link"
+live_url: "https://finforensics.onrender.com/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

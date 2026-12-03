@@ -5,10 +5,11 @@ title: "HireQube"
 round: null
 repo_url: "https://github.com/ssyy21/HireQube"
 demo_url: "https://youtu.be/65cjGG-gUSU?si=kXAp_x_S1FJw-Rp3"
+live_url: "https://tiger-graph-deploy--sneha192btcseai.replit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

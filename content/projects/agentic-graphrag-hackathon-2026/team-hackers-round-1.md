@@ -5,10 +5,11 @@ title: "GraphMind: Adaptive Agentic GraphRAG Investigation & Benchmarking Platfo
 round: "Round 1"
 repo_url: "https://github.com/bharath7981/Tiger-Graph-Hackathon-Project"
 demo_url: "https://drive.google.com/file/d/1xNrDcTW0YFHui_01ehXGxer6I1mNVK5W/view?usp=drivesdk"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

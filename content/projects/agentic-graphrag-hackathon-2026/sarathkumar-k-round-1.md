@@ -5,10 +5,11 @@ title: "fistround_v1 & firstround_v2"
 round: "Round 1"
 repo_url: "https://github.com/Sarath-Ju/tigergraph-hackathon.git"
 demo_url: "https://drive.google.com/drive/folders/1a85afd7YfeFhkVJCu49dQ1y2xrmj9LX2?usp=drive_link"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

@@ -5,10 +5,11 @@ title: "MedGraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/ArnavNimbark/medical-graphrag"
 demo_url: "https://youtu.be/jehRRnXVf-0"
+live_url: "https://medical-graphrag-ju9urvxguqdxrsr6uihjsh.streamlit.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An explainable conversational GraphRAG system for intelligent clinical prescription analysis and multi-hop drug interaction reasoning.

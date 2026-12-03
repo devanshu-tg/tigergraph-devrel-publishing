@@ -5,10 +5,11 @@ title: "PharmGraph Intelligence"
 round: "Round 1"
 repo_url: "https://github.com/sidakvasu8521-arch/GraphRAG-Inference-Hackathon-by-TigerGraph"
 demo_url: "https://drive.google.com/file/d/16qB-ikXmZXw1hqBOR4c6IfL9N0R7FpGi/view?usp=drivesdk"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 PharmGraph Intelligence — A biomedical GraphRAG system for drug interaction reasoning using TigerGraph, vector retrieval, and GPT-4o-mini.

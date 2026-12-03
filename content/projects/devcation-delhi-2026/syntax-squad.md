@@ -5,10 +5,11 @@ title: "VrikshVera"
 round: null
 repo_url: "https://github.com/dhairyabh/VrikshVera"
 demo_url: "https://jumpshare.com/folder/PCqFp0TRjGXwSgon8GS7"
+live_url: "https://vrikshvera-2.onrender.com/index.html"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

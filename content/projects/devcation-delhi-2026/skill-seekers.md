@@ -5,10 +5,11 @@ title: "Cyber Sentinal First"
 round: null
 repo_url: "https://github.com/pulkita2007/cyber-sentinal-first.git"
 demo_url: "https://drive.google.com/file/d/1jjIa7rCJvJYG72JQQU9-_brNTyWPUvD7/view?usp=sharing"
+live_url: "https://cyber-sentinal-first.vercel.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:52+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

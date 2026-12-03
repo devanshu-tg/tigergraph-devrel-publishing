@@ -5,10 +5,11 @@ title: "GraphRAG inference benchmark system"
 round: "Round 1"
 repo_url: "https://github.com/naveena-zen/graph-rag-benchmark"
 demo_url: "https://youtu.be/ivRysus49vY"
+live_url: "https://graph-rag-benchmark-ikwvchzqvpefhw3bh68ahe.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

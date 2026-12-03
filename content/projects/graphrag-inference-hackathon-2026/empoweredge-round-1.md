@@ -5,10 +5,11 @@ title: "GraphMind: Relationship-Aware GraphRAG Inference System"
 round: "Round 1"
 repo_url: "https://github.com/anusmriti-cyber/tigergraph2"
 demo_url: "https://drive.google.com/file/d/1U5RA6avLxm7MKsV-q7e0_DZUQPsDrJ1u/view?usp=drivesdk"
+live_url: "https://tigergraph2-1039363072449.asia-south1.run.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphMind is a GraphRAG-based inference comparison platform that evaluates three AI retrieval architectures: raw LLM inference, traditional vector RAG, and knowledge graph-powered GraphRAG. The system uses interconnected AI research papers to demonstrate how graph-aware retrieval improves multi-hop reasoning, reduces token usage, lowers inference latency, and delivers more contextually relevant responses compared to standard RAG approaches

@@ -5,10 +5,11 @@ title: "Token Comparison Across Three RAG Pipelines"
 round: "Round 1"
 repo_url: "https://github.com/Nilanshjain/three-pipeline-comparison"
 demo_url: "https://drive.google.com/file/d/1eA_U83cFzL8L5RzzuwipHpMGO-3Tozvy/view?usp=drive_link"
+live_url: "https://three-pipeline-comparison.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A side-by-side benchmark of LLM-Only, Basic RAG, and GraphRAG (against TigerGraph Savanna), holding corpus and synthesis model constant across all three pipelines so the deltas reflect retrieval strategy rather than model choice. The same Groq Llama 4 Scout 17B answers every query; the only thing that changes is what context (if any) is retrieved. Every internal LLM call is counted — including the ~13 score_candidate re-rankers.GraphRAG fires per query,so token figures are honest. Two reproducible configurations are shipped: a default config that hits the token-reduction rubric, and an adaptive config (one opt-in flag) that hits the accuracy bonus.

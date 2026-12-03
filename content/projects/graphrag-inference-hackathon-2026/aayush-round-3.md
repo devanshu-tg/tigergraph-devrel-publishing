@@ -5,10 +5,11 @@ title: "The Token Ledger — GraphRAG that pays 78% less"
 round: "Round 3"
 repo_url: "https://github.com/AayushG10/The-Token-Ledger-GraphRAG-that-pays-78-less"
 demo_url: "https://drive.google.com/file/d/1TTh1OcAYvQ5qhZiMJ_fYkfy5PSnLrYHn/view?usp=sharing"
+live_url: null
 placement: "2nd place – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 The Token Ledger is a TigerGraph-powered GraphRAG system that answers questions over

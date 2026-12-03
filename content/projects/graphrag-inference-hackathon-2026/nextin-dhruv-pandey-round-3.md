@@ -5,10 +5,11 @@ title: "TokenNinja"
 round: "Round 3"
 repo_url: "https://github.com/Dhruvpandey1476/TokenNinja-"
 demo_url: "https://www.loom.com/share/fbff28248e3348fc9652fb9d74d61b88"
+live_url: "https://tokenninja-production-3ac3.up.railway.app/"
 placement: "Finalist – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Three pipelines (LLM-Only, Traditional RAG, Optimized GraphRAG) compared on TigerGraph's SP100 SEC-filings dataset. TigerGraph Savanna serves as both graph and vector DB. A deterministic context optimizer (semantic dedup + MMR + graph-aware scoring + sentence compression, 0 extra tokens) cuts total inference tokens 51% vs RAG while improving accuracy — valid ordering LLM < RAG < GraphRAG, GraphRAG best on every metric and hop tier, proven by ablation. 3 runs, git-traceable.

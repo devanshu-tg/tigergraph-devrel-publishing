@@ -5,10 +5,11 @@ title: "OlympicRAG: When Does a Question Need an Agent?"
 round: "Round 1"
 repo_url: "https://github.com/nirmaljosephukken/olympicrag-agentic-graphrag"
 demo_url: "https://youtu.be/2mNsKZmQYvc"
+live_url: "https://nirmaljosephukken.github.io/olympicrag-agentic-graphrag/dashboard/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 OlympicRAG compares RAG, GraphRAG and Agentic GraphRAG on one TigerGraph Savanna graph built from the hackathon corpus, with the same LLM (Gemini 3.1 Flash-Lite) and the same questions, to find which questions need an agent and which do not.

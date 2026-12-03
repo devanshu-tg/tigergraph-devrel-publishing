@@ -5,10 +5,11 @@ title: "Hhg Fraud Agent"
 round: null
 repo_url: "https://github.com/shreesha345/hhg-fraud-agent"
 demo_url: null
+live_url: "https://hhg-goa-frontend-hc8k.vercel.app/"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

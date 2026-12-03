@@ -5,10 +5,11 @@ title: "ORACLE-GR: Glassmorphic Multi-Tenant GraphRAG Co-Pilot"
 round: "Round 1"
 repo_url: "https://github.com/seleno-phile/tigergraph.git"
 demo_url: "https://youtu.be/6-xeYZ-xCHE"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A production-grade, multi-tenant document intelligence system powered by a hybrid search pipeline (FastAPI, FAISS, and Gemini Pro/Flash) designed to resolve the fundamental limitations of traditional keyword RAG. 

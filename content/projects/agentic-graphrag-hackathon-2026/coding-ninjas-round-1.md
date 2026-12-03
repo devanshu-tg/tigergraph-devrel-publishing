@@ -5,10 +5,11 @@ title: "Agentic GraphRAG on TigerGraph: Measuring When Agentic Reasoning Is Wort
 round: "Round 1"
 repo_url: "https://github.com/chittoralovesh/agentic-graphrag-tigergraph"
 demo_url: "https://github.com/chittoralovesh/agentic-graphrag-tigergraph"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Three pipelines — RAG, GraphRAG, and Agentic GraphRAG — answer the same 100 questions

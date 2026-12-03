@@ -5,10 +5,11 @@ title: "OpportunityTrust"
 round: null
 repo_url: "https://github.com/PrakharGoel8320/OpportunityTrust"
 demo_url: "https://drive.google.com/file/d/1xWOmdxuVr6GTdwtz6c39KKz6E-g29Iv0/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

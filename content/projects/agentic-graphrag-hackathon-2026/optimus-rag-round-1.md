@@ -5,10 +5,11 @@ title: "TigerGraph Agentic GraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/AI-Club-World/tigergraph-agentic-graph-rag"
 demo_url: "https://drive.google.com/file/d/1Bqzcd1yDChUBnEyyp0J-oloY-u07GRl7/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 TigerGraph Agentic GraphRAG is a full-stack benchmarking and evaluation platform that runs standard RAG, GraphRAG, and Agentic GraphRAG side by side over the same TigerGraph knowledge graph and LLM. Using an Olympic Games corpus, it answers complex multi-hop, temporal, and aggregation questions to systematically demonstrate where multi-step agentic investigation with necessity routing achieves superior accuracy (up to 98% EM vs 59% RAG) and where it is overkill once token cost, latency, and complexity are measured.

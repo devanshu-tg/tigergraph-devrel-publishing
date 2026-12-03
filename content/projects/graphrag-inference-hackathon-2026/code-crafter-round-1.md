@@ -5,10 +5,11 @@ title: "InfernoGraph: Adaptive Multi-Hop GraphRAG Engine for Ultra-Low-Token AI 
 round: "Round 1"
 repo_url: "https://github.com/prajwal-mhase/InfernoGraph"
 demo_url: null
+live_url: "https://infernograph.vercel.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 InfernoGraph is an advanced GraphRAG benchmarking and inference optimization platform built for the TigerGraph GraphRAG Inference Hackathon. The system compares LLM-Only, Basic RAG, and Adaptive GraphRAG pipelines side-by-side to demonstrate how graph-powered reasoning dramatically reduces token consumption, latency, and inference cost while maintaining high answer accuracy.

@@ -5,10 +5,11 @@ title: "GraphRAG Investigation Platform — TigerGraph-Powered Financial Intelli
 round: "Round 1"
 repo_url: "https://github.com/Yash-kurosaki/Memory-Web"
 demo_url: "https://drive.google.com/file/d/1otZtrHA0dI2_XtsXkx1AWSIrRWH1UIkF/view?usp=sharing"
+live_url: "https://memory-web-sigma.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A TigerGraph-powered GraphRAG platform built to benchmark GraphRAG against traditional Vector-RAG and LLM-only pipelines for financial investigation tasks such as sanctions exposure, hidden ownership discovery, laundering-chain reconstruction, and shell-company analysis.

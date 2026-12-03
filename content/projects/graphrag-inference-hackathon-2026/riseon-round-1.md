@@ -5,10 +5,11 @@ title: "GraphRAG vs. Basic RAG vs. LLM-Only: A Token-Efficiency Benchmark"
 round: "Round 1"
 repo_url: "https://github.com/Yash11778/Graph-RAG.git"
 demo_url: "https://drive.google.com/drive/folders/1uuXQb4o47hqEMlrkeVbmCPfSaJ1RbpO7?usp=sharing"
+live_url: "https://graph-rag-chi.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

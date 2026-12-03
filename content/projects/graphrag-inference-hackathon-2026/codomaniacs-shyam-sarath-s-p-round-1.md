@@ -5,10 +5,11 @@ title: "GRAPH MIND AI"
 round: "Round 1"
 repo_url: "https://github.com/Shyam-Sarath/TIGER-GRAPH-HACKATHON"
 demo_url: "https://drive.google.com/file/d/1k-b9rXZ-IssyCxN1jPjZpf1A8RGEZISC/view?usp=sharing"
+live_url: "https://karthiktheprogrammer.github.io/dashboard/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 This project is an AI-powered GraphRAG intelligence platform developed for the TigerGraph GraphRAG Hackathon. The system compares traditional LLM responses, Basic RAG pipelines, and GraphRAG-based retrieval to analyze differences in reasoning quality, factual accuracy, token efficiency, and retrieval performance.

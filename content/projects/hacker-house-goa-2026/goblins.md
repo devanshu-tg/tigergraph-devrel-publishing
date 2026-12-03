@@ -5,10 +5,11 @@ title: "Tiger Graph"
 round: null
 repo_url: "https://github.com/aryangupta1411/Tiger-graph"
 demo_url: "https://youtu.be/ukipV4v2PTk"
+live_url: "https://tigergraph-ui-production.up.railway.app/graph"
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

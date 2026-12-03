@@ -5,10 +5,11 @@ title: "GraphRAG for SEC Filings: Answering Multi-Hop Financial Questions with T
 round: "Round 3"
 repo_url: "https://github.com/i-J37/TigerGraphHack.git"
 demo_url: "https://github.com/i-J37/TigerGraphHack.git"
+live_url: null
 placement: "Finalist – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 I built a GraphRAG pipeline over 400 SEC filings (10-K, 8-K, DEF14A) from 100 companies, using TigerGraph to model relationships between companies, people, auditors, and corporate events. Instead of just retrieving text chunks, the system traverses the graph to answer questions that need multiple hops like who audits a company, who's on its board, or who's replacing its CEO and cites the exact filing behind every answer. We compared it head to head against a plain LLM and a traditional RAG baseline to show where graph-native reasoning actually wins.

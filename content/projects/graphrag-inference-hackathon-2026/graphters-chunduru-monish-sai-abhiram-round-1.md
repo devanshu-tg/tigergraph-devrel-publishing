@@ -5,10 +5,11 @@ title: "CrystalRAG: High-Fidelity Materials Discovery via GraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/Monish102006/materials-science-graphrag"
 demo_url: "https://drive.google.com/file/d/1w198O8fmI4BkNw1fnCAanwOHWh3aaE2n/view?usp=drivesdk"
+live_url: "https://materials-science-graphrag-gwybuheo9ghvyou8tbnuav.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A side-by-side benchmarking pipeline utilizing TigerGraph to prove that multi-hop knowledge retrieval significantly reduces token cost and LLM hallucinations in materials science research compared to traditional Vector RAG

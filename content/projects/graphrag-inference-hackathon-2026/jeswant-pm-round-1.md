@@ -5,10 +5,11 @@ title: "GraphRAG Inference Benchmark: Proving Token Cost Reduction on Ancient Tr
 round: "Round 1"
 repo_url: "https://github.com/i-J37/graphrag-hack"
 demo_url: "https://drive.google.com/file/d/1DtIbRK-GDfrzM8TuzxJzbmGznRBmlNNj/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A 3-pipeline benchmark comparing LLM-Only (baseline), Basic RAG (FAISS + sentence-transformers), and GraphRAG (TigerGraph CE + semantic entity seeding + 3-hop multi-hop traversal) on a 2.56M-token ancient trade routes knowledge base. GraphRAG delivers 20.5% fewer tokens than Basic RAG, 11.3% fewer than LLM-Only, up to 64.4% reduction on individual queries, and achieves a perfect LLM Judge score of 5.0/5 vs Basic RAG's FAIL (2.3/5). Built with TigerGraph Community Edition, Groq LLaMA, FAISS, sentence-transformers, BERTScore, and Gradio.

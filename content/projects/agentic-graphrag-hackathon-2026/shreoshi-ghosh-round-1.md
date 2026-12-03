@@ -5,10 +5,11 @@ title: "AgentOrNot: RAG vs GraphRAG vs Agentic GraphRAG on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/ShreoshiIQ/EvidenceLab/tree/main"
 demo_url: "https://youtu.be/qiboHQKgEUQ?si=48lXTTRPZtGQG8jq"
+live_url: "https://evidencelab-o6kquyvr5g5geea6ddxnpe.streamlit.app/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 EvidenceLab runs RAG, GraphRAG and an agentic GraphRAG pipeline on the same TigerGraph graph and the same Gemini model, then shows which question types need an agent. Agentic reaches 98% on 100 public questions, against 53% for RAG and 62% for GraphRAG.

@@ -5,10 +5,11 @@ title: "NetraVote"
 round: null
 repo_url: "https://github.com/AnushreeJ13/NetraVote"
 demo_url: "https://drive.google.com/drive/folders/1iq1a9TwMoFPZ1puq6qFCp6YWvu3pSkjr?usp=sharing"
+live_url: null
 placement: "Winner"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

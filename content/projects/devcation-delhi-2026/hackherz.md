@@ -5,10 +5,11 @@ title: "AI Career Recommendation System"
 round: null
 repo_url: "https://github.com/Mehak-Kansal12/AI-Career-Recommendation-System"
 demo_url: "https://drive.google.com/file/d/14Or-_YNuuQPZw8FlGxpVdJqrk4VQQvdR/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

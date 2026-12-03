@@ -5,10 +5,11 @@ title: "HackerHouse TigerGraph"
 round: null
 repo_url: "https://github.com/Prayant-M/HackerHouse_TigerGraph"
 demo_url: "https://youtu.be/w5bEZPW9vfg"
+live_url: "https://prayant-fraudgraph-console.static.hf.space/index.html#/monitoring"
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:46+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

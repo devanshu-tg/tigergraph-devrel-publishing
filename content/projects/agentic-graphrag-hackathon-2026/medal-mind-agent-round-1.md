@@ -5,10 +5,11 @@ title: "Medalmind-Agentic-Graph-RAG"
 round: "Round 1"
 repo_url: "https://github.com/tatasuresh/medalmind-agentic-graphrag"
 demo_url: "https://youtu.be/YeMNM1Sl5Ow"
+live_url: "https://agentic-graphrag.vercel.app/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

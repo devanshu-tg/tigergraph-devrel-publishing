@@ -5,10 +5,11 @@ title: "EVIDENCE GRAPH – Agentic GraphRAG for Olympic History Question Answeri
 round: "Round 1"
 repo_url: "https://github.com/rakshithamit25-cloud/Agentic-Graphrag-Bbenchmark"
 demo_url: "https://youtu.be/5XK0KovG8tU"
+live_url: "https://agentic-graphrag-bbenchmark-mfmyxjyiqyrx6essbkiffo.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 EVIDENCE GRAPH is an Agentic GraphRAG-based question-answering system for complex Olympic history queries. It combines semantic document retrieval (RAG), TigerGraph knowledge-graph traversal (GraphRAG), and adaptive AI-agent reasoning (Agentic GraphRAG) to retrieve, connect, verify, and reason over evidence from Olympic historical documents. The system supports multi-hop, temporal, aggregation, lookup, and superlative questions, while providing evidence-backed answers and investigation traces. It is evaluated using a three-way benchmark comparing RAG, GraphRAG, and Agentic GraphRAG performance.

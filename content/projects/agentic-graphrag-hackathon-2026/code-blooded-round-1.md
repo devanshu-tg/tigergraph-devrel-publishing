@@ -5,10 +5,11 @@ title: "Tigergraph Agentic Graphrag"
 round: "Round 1"
 repo_url: "https://github.com/Tiwari-Harshvardhan/tigergraph_agentic_graphrag"
 demo_url: "https://youtu.be/joU8DJo1UKU?si=Vc_mvH_ieocnuths"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:48+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

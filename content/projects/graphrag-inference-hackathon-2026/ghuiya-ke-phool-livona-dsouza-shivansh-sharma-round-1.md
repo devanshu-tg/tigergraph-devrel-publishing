@@ -5,10 +5,11 @@ title: "PAPERSLASH"
 round: "Round 1"
 repo_url: "https://github.com/sumoseye/TigerGraph-RAG-Supremacy"
 demo_url: "https://drive.google.com/drive/folders/1NMi33MibJxkbaLBgvU68xY0CHzWdMHqW?usp=drive_link"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:42+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 PAPERSLASH , a project based on making research simpler .It is able to not just find the documents but find connections which can help users in their research. It can provide a better recommendation to future readings, at lower tokens and at lesser latency. Our team made use of savanna as well there were mutliple agents as well which used some inbuilt algorithms like pageranker and centrality to further improve the bertscore and llm-as-judge results.

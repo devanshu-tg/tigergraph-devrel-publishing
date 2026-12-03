@@ -5,10 +5,11 @@ title: "DisasterGraph"
 round: null
 repo_url: "https://github.com/Vishad-byte/DisasterGraph"
 demo_url: "https://www.loom.com/share/b82e99dbe75740ef9fcf139830a0c89b"
+live_url: "https://disastergraph-dashboard.onrender.com/ui"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

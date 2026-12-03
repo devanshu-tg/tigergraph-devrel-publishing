@@ -5,10 +5,11 @@ title: "Olympic Investigator — Agentic GraphRAG on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/kaviyarasan2865/graphRAG"
 demo_url: "https://drive.google.com/file/d/1kgm8t9iDXLg1QfzW1f63Aoi2v5ith-oL/view?usp=sharing"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Olympics Investigator answers natural-language questions over a 2,951-document Olympic-events corpus three different ways — RAG, GraphRAG, and Agentic GraphRAG — all against the same TigerGraph Savanna graph + vector store, so the comparison is fair. The corpus is parsed into a knowledge graph (Events, Games, Venues, Sports, Athletes, Countries, with medal, venue, sport, and temporal prev/next edges) and every document is embedded into TigerGraph's native HNSW vector index. The agentic pipeline uses a LangGraph state machine that plans one tool at a time — vector search, graph traversal, aggregation, superlative, multi-hop venue/date lookup, temporal navigation — evaluates the evidence it gathers, and decides when it has enough to answer. The result quantifies the hackathon's core question: simple retrieval is enough for lookups, GraphRAG handles temporal reasoning, but counting, ranking, and multi-hop questions genuinely need an agent that can scan the whole graph.

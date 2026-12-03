@@ -5,10 +5,11 @@ title: "OCCAM: Cost-Aware Agentic GraphRAG on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/TusharTechs/occam-graphrag"
 demo_url: "https://youtu.be/GZv81QXV2gw"
+live_url: "https://tushartechs.github.io/occam-graphrag/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Everyone is adding agents to retrieval, but nobody measures what they cost. OCCAM runs RAG, GraphRAG and Agentic GraphRAG on the same 100 questions, then adds a router that sends each question to the cheapest tier that can truly answer it. The router escalates only when a tier can name what it was missing. On the public set, it matches the agent's 100% accuracy at 64 tokens per question instead of 890, about 14× cheaper. 98 of 100 questions need no LLM call at all. Every agent tool is an installed GSQL query on TigerGraph Savanna, with embeddings stored beside the graph as a vector attribute. We report evidence recall next to accuracy, and we document where it breaks.

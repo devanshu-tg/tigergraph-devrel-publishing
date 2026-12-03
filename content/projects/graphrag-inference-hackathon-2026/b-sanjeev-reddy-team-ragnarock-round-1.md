@@ -5,10 +5,11 @@ title: "LegalGraphRAG compares three inference pipelines over a large legal corp
 round: "Round 1"
 repo_url: "https://github.com/Mr-Daker/legal-graphrag-bench"
 demo_url: "https://drive.google.com/file/d/127PhKF6Agn4azUu3XgK5uJdUqxDlLjEd/view?usp=sharing"
+live_url: "https://legal-graph-rag-91884.web.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 LegalGraphRAG compares three inference pipelines over a large legal corpus: LLM-only, Basic RAG, and GraphRAG built on the official TigerGraph GraphRAG repository. The system adds a legal graph schema, EA-style query routing, CommunityReport retrieval, PathRAG-light pruning, Gemini answer generation, and a React/Node benchmark dashboard. Final results show GraphRAG achieving 100% LLM-as-a-Judge pass rate, 0.9003 BERTScore raw, 0.7013 BERTScore rescaled, and 36.61% token reduction versus Basic RAG.

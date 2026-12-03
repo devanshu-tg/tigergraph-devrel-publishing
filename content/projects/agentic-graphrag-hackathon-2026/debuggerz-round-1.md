@@ -5,10 +5,11 @@ title: "TigerRAG and TigerRAG"
 round: "Round 1"
 repo_url: "https://github.com/arpitnegi1479/TigerRag-.git"
 demo_url: "https://github.com/arpitnegi1479/TigerRag-.git"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:48+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 TigerRAG and TigerRAG is an intelligent retrieval system designed to compare Traditional RAG, GraphRAG, and Agentic GraphRAG approaches. It follows a layered backend architecture that enables multi-mode retrieval, knowledge-graph reasoning, and agentic workflows within a unified system, making it easier to evaluate and understand the strengths of each approach.

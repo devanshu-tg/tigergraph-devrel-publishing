@@ -5,10 +5,11 @@ title: "Round 3 - TigerGraph Inference Hackathon"
 round: "Round 1, Round 3"
 repo_url: "https://github.com/SriLakshmiPolavarapu/TigerGraph_Hackathon"
 demo_url: "https://drive.google.com/file/d/1wKRoTH6O5rnpHwf_3TPYxEdNIdQTbLW8/view?usp=sharing"
+live_url: "https://tigergraph-hackathon1.streamlit.app/"
 placement: "Finalist – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:38:12+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

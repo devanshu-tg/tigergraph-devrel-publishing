@@ -5,10 +5,11 @@ title: "SentinelGraph"
 round: null
 repo_url: "https://github.com/mohammadaves2025-dotcom/SentinelGraph"
 demo_url: "https://drive.google.com/file/d/1uiMn8_158nCr9ZGRY2XwcfPk-0WwtmLE/view?usp=drive_link"
+live_url: "https://sentinel-graph-szgt.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

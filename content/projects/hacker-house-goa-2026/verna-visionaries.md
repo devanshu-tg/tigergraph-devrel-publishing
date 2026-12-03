@@ -5,10 +5,11 @@ title: "Tigergraph Fraud Agent"
 round: null
 repo_url: "https://github.com/jitheender-ops/tigergraph-fraud-agent"
 demo_url: "https://youtu.be/65F2-8xmX9Q"
+live_url: null
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

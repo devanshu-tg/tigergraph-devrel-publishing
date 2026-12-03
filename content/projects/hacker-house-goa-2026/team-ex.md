@@ -5,10 +5,11 @@ title: "Fraudlens Tigergraph"
 round: null
 repo_url: "https://github.com/samarthputhraya/fraudlens-tigergraph"
 demo_url: "https://youtu.be/hMCUqjbN9js?si=wJPxXt_Av67RlP4x"
+live_url: null
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

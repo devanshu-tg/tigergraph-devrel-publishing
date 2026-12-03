@@ -5,10 +5,11 @@ title: "Agentic GraphRAG: Intelligent Multi-Hop Question Answering with TigerGra
 round: "Round 1"
 repo_url: "https://github.com/Satya123221/agentic-graphrag"
 demo_url: "https://youtu.be/cl5CfZ1YYwU"
+live_url: null
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Agentic GraphRAG is an AI-powered question-answering system that combines RAG, GraphRAG, and agentic reasoning to answer complex, multi-hop questions using document evidence and a TigerGraph knowledge graph. The agent dynamically selects tools, explores entities and relationships, retrieves supporting evidence, and determines when it has enough information to answer. The system also benchmarks RAG, GraphRAG, and Agentic GraphRAG on 100 public questions, achieving 10% accuracy for RAG, 60% for GraphRAG, and 92% for Agentic GraphRAG.

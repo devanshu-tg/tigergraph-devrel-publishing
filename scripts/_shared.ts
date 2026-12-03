@@ -104,6 +104,20 @@ export function cleanUrl(value: string | undefined, preferGithub = false): strin
   return /^https?:\/\//i.test(url) ? url : `https://${url}`;
 }
 
+// A link to a running app, or null. Code repos, files, videos and localhost links don't count.
+const NOT_AN_APP = /^(github\.com|gitlab\.com|bitbucket\.org|drive\.google\.com|docs\.google\.com|(www\.)?youtube\.com|youtu\.be|(www\.)?loom\.com|localhost|127\.0\.0\.1)$/i;
+export function liveAppUrl(url: string | null): string | null {
+  if (!url) return null;
+  try {
+    const { hostname, pathname } = new URL(url);
+    if (NOT_AN_APP.test(hostname)) return null;
+    if (/^(www\.)?huggingface\.co$/i.test(hostname) && !pathname.startsWith("/spaces/")) return null;
+    return url;
+  } catch {
+    return null;
+  }
+}
+
 // "https://github.com/Owner/Repo.git/tree/main" → { owner: "owner", repo: "repo" }.
 export function repoKey(url: string | null | undefined): { owner: string; repo: string | null } | null {
   const m = (url ?? "").match(/^https?:\/\/(?:www\.)?github\.com\/([^/\s?#]+)(?:\/([^/\s?#]+))?/i);

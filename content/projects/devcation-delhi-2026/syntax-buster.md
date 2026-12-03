@@ -5,10 +5,11 @@ title: "Cinematch Engine"
 round: null
 repo_url: "https://github.com/prateeksharmacoder-sys/cinematch-engine"
 demo_url: "https://drive.google.com/file/d/1RDEIDooF2JmNuL86nW6DmbfBp4RCPTRI/view?usp=drivesdk"
+live_url: "https://cinematch-engine-frontend.onrender.com"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:52+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

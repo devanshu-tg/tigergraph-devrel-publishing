@@ -5,10 +5,11 @@ title: "PaperWeave - Graph-grounded benchmarking for scientific paper reasoning"
 round: "Round 1"
 repo_url: "https://github.com/shoaib2000857/paperweave"
 demo_url: "https://drive.google.com/drive/folders/1TVMidoxTuUPBR58k0bz1m70Q7wXIrC3e?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

@@ -5,10 +5,11 @@ title: "GraphRAG vs Basic RAG — Token-Efficient LLM Inference on TigerGraph"
 round: "Round 2"
 repo_url: "https://github.com/knightwalker96/graphrag-inference-hackathon"
 demo_url: "https://www.loom.com/share/d8ddc83198b949cba89f6fbee424cfb4"
+live_url: "https://knightwalker96-graphrag-inference-hackathon-app-k9q1vq.streamlit.app"
 placement: "2nd place – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

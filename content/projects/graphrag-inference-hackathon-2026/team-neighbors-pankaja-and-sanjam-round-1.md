@@ -5,10 +5,11 @@ title: "GraphRAG Inference Benchmark Dashboard"
 round: "Round 1"
 repo_url: "https://github.com/SD1920/GraphRAG"
 demo_url: "https://drive.google.com/file/d/1Ry0Kkl5iGcdIf25eO-bEgWjvw37qxqLD/view?usp=sharing"
+live_url: "https://huggingface.co/spaces/Sanjam19/GraphRAG"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An interactive benchmarking dashboard that compares LLM-Only, Basic RAG, and GraphRAG pipelines on large-scale financial datasets using token usage, latency, cost, and accuracy metrics. The system evaluates how graph-based retrieval improves token efficiency while maintaining answer quality through relationship-aware context generation.

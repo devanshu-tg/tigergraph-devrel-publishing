@@ -5,10 +5,11 @@ title: "Optimized TigerGraph GraphRAG for SEC Filings, Cutting Tokens While Rais
 round: "Round 3"
 repo_url: "https://github.com/Yash11778/sp100-GraphRAG.git"
 demo_url: "https://drive.google.com/file/d/1lWObvWm6E5JeINGdWFe6ywAHs4VOpMld/view?usp=sharing"
+live_url: "https://graphrag-dashboard-blue.vercel.app"
 placement: "Finalist – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A three-pipeline benchmark showing that a TigerGraph-powered GraphRAG answers S&P-100 SEC-filing questions 62% correctly vs 15% for traditional RAG - using 45% fewer tokens.

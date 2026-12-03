@@ -5,10 +5,11 @@ title: "GraphProbe AI"
 round: "Round 1"
 repo_url: "https://github.com/Sreevalli20/agentic-tiger"
 demo_url: "https://drive.google.com/file/d/1obUHMtR-ktSHVjJRqXMEte4sfuNkzgT_/view?usp=sharing"
+live_url: "https://frontend-gamma-ecru-m8dndislo7.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphProbe AI is an agentic GraphRAG investigation platform that answers complex questions by combining document retrieval, entity linking, graph traversal, evidence evaluation, and multi-step reasoning. Its agentic orchestrator dynamically determines the next investigation step based on the question, discovered entities, relationships, and evidence sufficiency, while providing an explainable investigation trace showing how the final finding was reached and why the investigation stopped.

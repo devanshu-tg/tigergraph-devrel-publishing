@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark: Proving Graph-Based Retrieval at Scale"
 round: "Round 1"
 repo_url: "https://github.com/VedantDhavan/graphrag-benchmark"
 demo_url: "https://drive.google.com/file/d/18w-vi6ImKiVGs3gb7oMOCJH86Ink114p/view?usp=sharing"
+live_url: "https://graphrag-benchmark.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A production-grade benchmarking platform that compares LLM-only, Basic RAG, and NetworkX-based GraphRAG on a 2 million token corpus of scientific papers. The system measures token usage, latency, cost, and answer accuracy using LLM-as-a-Judge and BERTScore, and presents results in an interactive dashboard. Built with Next.js, FastAPI, ChromaDB, and NetworkX, the project demonstrates that graph-structured retrieval and multi-hop reasoning can outperform traditional retrieval approaches while remaining lightweight, reproducible, and easy to deploy.

@@ -5,10 +5,11 @@ title: "MediGraph — GraphRAG Inference Benchmark on CORD-19 Biomedical Corpus"
 round: "Round 1"
 repo_url: "https://github.com/debug-create/tigergraphRAG"
 demo_url: null
+live_url: "https://tigergraph-rag-final.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A complete 3-pipeline inference benchmark proving GraphRAG reduces LLM token 

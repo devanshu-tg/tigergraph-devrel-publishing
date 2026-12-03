@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark"
 round: "Round 1"
 repo_url: "https://github.com/Sayandeep-the-coder/graphrag-benchmark"
 demo_url: "https://drive.google.com/drive/folders/1KpB_X519HNni2YJRRZIGrr0ZnNWv8JMN"
+live_url: "https://graphrag-benchmark-kgec.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

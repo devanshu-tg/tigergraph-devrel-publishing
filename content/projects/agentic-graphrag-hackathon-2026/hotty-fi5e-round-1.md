@@ -5,10 +5,11 @@ title: "Interlock-TG"
 round: "Round 1"
 repo_url: "https://github.com/Tetra4ge/Interlock-TG"
 demo_url: "https://youtu.be/6HGVBAgjBfM?si=fT_H9LRyNX6vbvzT"
+live_url: "https://interlock-tg.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Interlock is an end-to-end AI platform that uncovers hidden corporate governance risks, board entanglements, and related-party transaction trails by extracting structured data from dense Indian regulatory filings and modeling it within a TigerGraph knowledge graph. Built to solve the limitations of standard vector search, the system runs three distinct question-answering architectures—Standard RAG, GraphRAG, and Agentic GraphRAG—side-by-side against the exact same corpus. Through a full-stack Next.js dashboard, users can ask complex multi-hop questions, visualize the underlying graph traversals, and objectively compare accuracy, cost, and latency, ensuring every claim is strictly grounded to a verbatim quote in a source PDF.

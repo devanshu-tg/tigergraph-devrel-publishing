@@ -5,10 +5,11 @@ title: "Investigation Certificates: Provable Evidence Retrieval for Agentic Grap
 round: "Round 1"
 repo_url: "https://github.com/HarshdipSaha/tigergraph-agentic-graphrag"
 demo_url: "https://www.loom.com/share/6c4edb59ed714f1694d1bc65cca2d934"
+live_url: "https://investigation-certificates.streamlit.app/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Standard similarity search finds chunks that look relevant, but counting and aggregation queries require every record that matches the predicate. When evaluating 2004 Olympic events, plain RAG and GraphRAG both scored 0% on aggregation and superlative queries because top-k sampling missed up to 90% of the matching events. We resolved this on TigerGraph Savanna by generating an Investigation Certificate for every answer. The system validates the agent’s retrieved evidence set against TigerGraph’s GSQL structural count, delivering 99% accuracy at just 18 tokens and 0.41 seconds per query.

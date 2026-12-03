@@ -38,6 +38,7 @@ import {
   titleFromRepo,
   validateAll,
   type CsvRow,
+  liveAppUrl,
 } from "./_shared";
 
 type FieldSpec = string | { column: string; label?: string };
@@ -47,6 +48,7 @@ type Mapping = {
   description?: string[];
   repo_url: string[];
   demo_url?: string[];
+  live_url?: string[];
   image_url?: string[];
   title_from_first_line?: boolean;
   title_fallback_repo_name?: boolean;
@@ -93,6 +95,7 @@ const columns = {
   description: col(mapping.description),
   repo_url: col(mapping.repo_url),
   demo_url: col(mapping.demo_url),
+  live_url: col(mapping.live_url),
   image_url: col(mapping.image_url),
   timestamp: col(mapping.timestamp),
 };
@@ -187,6 +190,7 @@ type Candidate = {
   description: string;
   repo: string;
   demo: string | null;
+  live: string | null;
   image: string | null;
   time: number;
   identities: string[];
@@ -244,6 +248,7 @@ rows.forEach((row, index) => {
     description,
     repo,
     demo: columns.demo_url ? cleanUrl(cell(row, columns.demo_url)) : null,
+    live: columns.live_url ? liveAppUrl(cleanUrl(cell(row, columns.live_url))) : null,
     image: columns.image_url ? cleanUrl(cell(row, columns.image_url)) : null,
     time: timestampValue(cell(row, columns.timestamp)),
     identities: [
@@ -339,6 +344,7 @@ for (const c of chosen.sort((a, b) => a.team.localeCompare(b.team))) {
     round: mergeRounds(match?.data.round, round),
     repo_url: c.repo,
     demo_url: c.demo,
+    live_url: c.live ?? (match?.data.live_url as string | null | undefined) ?? null,
     placement: emptyToNull(match?.data.placement as string | undefined),
     prize: emptyToNull(match?.data.prize as string | undefined),
     image_url: c.image ?? (match?.data.image_url as string | null | undefined) ?? null,

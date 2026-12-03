@@ -5,10 +5,11 @@ title: "RxGR RAG — Biomedical GraphRAG Inference System"
 round: "Round 1"
 repo_url: "https://github.com/ShahiTechnovation/RxGR"
 demo_url: "https://drive.google.com/file/d/1p8GdacA90IzSyUMJ1gUvc5pZxNOfeoZ_/view?usp=sharing"
+live_url: "https://rxgr.vercel.app/demo"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 RxGR RAG proves that graph-powered retrieval dramatically reduces 

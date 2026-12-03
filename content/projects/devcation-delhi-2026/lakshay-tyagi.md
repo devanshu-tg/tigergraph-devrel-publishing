@@ -5,10 +5,11 @@ title: "Fraud Multiverse"
 round: null
 repo_url: "https://github.com/Sanidhya-Sehgal/fraud-multiverse"
 demo_url: null
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:51+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

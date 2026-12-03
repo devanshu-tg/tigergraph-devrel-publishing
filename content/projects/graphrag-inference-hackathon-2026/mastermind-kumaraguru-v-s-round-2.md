@@ -5,10 +5,11 @@ title: "GraphRAG Inference Engine"
 round: "Round 2"
 repo_url: "https://github.com/MUTHUKUMARAN-K-1/graphrag-inference-hackathon"
 demo_url: "https://drive.google.com/file/d/1L0KhsKgBo8d9rrgrTWH_CBkGWtoYGcoE/view?usp=sharing"
+live_url: "https://tigergraph-dashboard.vercel.app/"
 placement: "3rd place – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphRAG Inference Engine — Multi-Pipeline Question Answering System with Novel Graph Retrieval Techniques

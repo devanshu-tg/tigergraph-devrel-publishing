@@ -5,10 +5,11 @@ title: "Chakravyuh Fraud Agent"
 round: null
 repo_url: "https://github.com/Tanmay2006-Tech/chakravyuh-fraud-agent"
 demo_url: "https://drive.google.com/file/d/1bywYUzzxZ-JhuGxp5YcdiwOzunb2odny/view?usp=sharing"
+live_url: "https://chakravyuh-fraud-agent.streamlit.app"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

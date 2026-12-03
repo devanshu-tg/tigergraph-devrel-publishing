@@ -5,10 +5,11 @@ title: "HHGOA TASK 4 TigerGraph Agentic Fraud Investigation HHGOA 404 SYNDICATE"
 round: null
 repo_url: "https://github.com/legitnieraj1/HHGOA-TASK-4--TigerGraph-Agentic-Fraud-Investigation-HHGOA-404-SYNDICATE-"
 demo_url: "https://youtu.be/WmM7LX--7A4"
+live_url: "https://team404syndicate.vercel.app/"
 placement: "Top 30"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:46+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Notes from the team

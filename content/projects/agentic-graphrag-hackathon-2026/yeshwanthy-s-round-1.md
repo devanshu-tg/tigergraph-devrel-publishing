@@ -5,10 +5,11 @@ title: "Agentic GraphRAG for  Olympic Data Question Answering"
 round: "Round 1"
 repo_url: "https://github.com/yeshiraK/tigergraph-hackathon"
 demo_url: "https://youtu.be/6HGVBAgjBfM?si=PW3Gnau8pLnJCD22"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An agentic GraphRAG system built with TigerGraph that combines graph-based reasoning, vector retrieval, and adaptive retrieval strategies to answer complex questions over Olympic data. The system dynamically selects between vector RAG, graph reasoning, and multi-hop retrieval, with evidence verification and bounded repair to improve answer reliability.

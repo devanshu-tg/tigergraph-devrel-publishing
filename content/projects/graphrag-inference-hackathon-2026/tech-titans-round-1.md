@@ -5,10 +5,11 @@ title: "GraphRAG-X: Relationship-Aware Retrieval using TigerGraph and LLMs"
 round: "Round 1"
 repo_url: "https://github.com/RAJVARDHAN45M/Tiger_Graph_GraphRag"
 demo_url: "https://youtu.be/qrOqqehZjz0"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphRAG-X is an advanced Retrieval-Augmented Generation (RAG) system that combines Large Language Models, semantic embeddings, and TigerGraph-powered knowledge graphs to improve retrieval accuracy, reduce hallucinations, and enable multi-hop reasoning. The system performs document chunking, entity and relationship extraction, graph-based indexing, semantic similarity search, and context-aware response generation using OpenRouter LLMs and HuggingFace embeddings. Compared to traditional RAG pipelines, GraphRAG-X achieves lower token usage, faster retrieval, and significantly higher answer grounding through relationship-aware graph traversal and hybrid semantic retrieval.

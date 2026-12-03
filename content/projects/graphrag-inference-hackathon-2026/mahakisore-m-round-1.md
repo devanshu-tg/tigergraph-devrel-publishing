@@ -5,10 +5,11 @@ title: "BiomedKG RAG Benchmark Suite"
 round: "Round 1"
 repo_url: "https://github.com/Mahakisore7/Graph-RAG"
 demo_url: "https://www.loom.com/share/6b32cacc50d046ea9935fae551d45156"
+live_url: "https://graphrag-dashboard.onrender.com"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 BiomedKG RAG Benchmark Suite: A comprehensive benchmarking platform that evaluates the performance, cost, and efficiency of LLM-only, Basic RAG (Qdrant), and GraphRAG (TigerGraph) architectures. The suite processes complex biomedical queries to demonstrate how GraphRAG drastically reduces token consumption, latency, and cost while improving answer accuracy by leveraging TigerGraph's interconnected knowledge graph structure compared to traditional semantic search or zero-shot generation.

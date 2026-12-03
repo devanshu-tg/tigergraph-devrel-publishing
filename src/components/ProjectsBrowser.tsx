@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { Tier } from "@/lib/placement";
-import { ChevronIcon, CodeIcon, PlayIcon, SearchIcon, TrophyIcon, UsersIcon } from "./icons";
+import { ChevronIcon, CodeIcon, ExternalIcon, PlayIcon, SearchIcon, TrophyIcon, UsersIcon } from "./icons";
 
 export type ProjectView = {
   id: string;
@@ -12,6 +12,7 @@ export type ProjectView = {
   html: string;
   repo_url: string;
   demo_url: string | null;
+  live_url: string | null;
   placement: string | null;
   tier: Tier | null;
 };
@@ -58,6 +59,11 @@ function Links({ p }: { p: ProjectView }) {
       {p.demo_url && (
         <a className="btn btn-secondary btn-sm" href={p.demo_url} target="_blank" rel="noopener noreferrer">
           <PlayIcon size={15} /> Demo
+        </a>
+      )}
+      {p.live_url && (
+        <a className="btn btn-secondary btn-sm" href={p.live_url} target="_blank" rel="noopener noreferrer">
+          <ExternalIcon size={15} /> Live app
         </a>
       )}
     </>

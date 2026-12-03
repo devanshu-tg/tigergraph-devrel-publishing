@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark: Token-Efficient Inference with TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/kartik2006-f/TIGERRAG/tree/main"
 demo_url: "https://drive.google.com/file/d/1-_n_nSkC_1u21qUB4vsOB1eZiESjRz_7/view?usp=drivesdk"
+live_url: "https://teamblue01.netlify.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A high-performance benchmarking suite and interactive dashboard comparing Graph-based Retrieval-Augmented Generation (GraphRAG) against traditional RAG. Built with TigerGraph savanna and Gemini, this project demonstrates how GraphRAG significantly reduces LLM token consumption while achieving superior accuracy on complex, multi-hop reasoning tasks using the SEC EDGAR dataset.

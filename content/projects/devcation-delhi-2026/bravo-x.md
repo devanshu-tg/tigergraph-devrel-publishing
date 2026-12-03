@@ -5,10 +5,11 @@ title: "Code Dependency Impact Analyzer For Large Codebases"
 round: null
 repo_url: "https://github.com/Ujjansh05/Code-Dependency-Impact-Analyzer-For-Large-Codebases-"
 demo_url: "https://drive.google.com/drive/folders/1OasZxS48ZddsXhKknd1T_wntP3vxm2jg?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:51+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

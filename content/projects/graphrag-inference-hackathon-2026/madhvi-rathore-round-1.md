@@ -5,10 +5,11 @@ title: "Bayerische Motoren Werke"
 round: "Round 1"
 repo_url: "https://github.com/madhvirathor14/bayerische-motoren-werke"
 demo_url: "https://youtu.be/u3bTFkxMxEY"
+live_url: "https://huggingface.co/spaces/madhvirathor14/bayerische-motoren-werke"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Bayerische Motoren Werke — GraphRAG Inference Engine                                                                 The Problem We Solved

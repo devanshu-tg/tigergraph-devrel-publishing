@@ -5,10 +5,11 @@ title: "STELLIUM"
 round: "Round 1"
 repo_url: "https://github.com/simon-derock/stellium"
 demo_url: "https://drive.google.com/file/d/1QtLyBDoRVdOwyd2Qg9iSP7BkmalV5B1L/view?usp=sharing"
+live_url: "https://stellium.philipsimonderock.com/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

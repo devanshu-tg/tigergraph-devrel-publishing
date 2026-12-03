@@ -5,10 +5,11 @@ title: "CampusGraphAi"
 round: "Round 1"
 repo_url: "https://github.com/JAGDISH848/CampusGraphAi"
 demo_url: "https://1drv.ms/v/c/3f1542739c829e35/IQBLewXc1C3xQ4FQ_87uK-O5AQMTIsP0CRsJapnqC856agI?e=Z8409U"
+live_url: "https://jagdishpatel.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Benchmark results

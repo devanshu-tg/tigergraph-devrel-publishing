@@ -5,10 +5,11 @@ title: "GraphRAG Inference System: Reducing LLM Token Usage Using Knowledge Grap
 round: "Round 1"
 repo_url: "https://github.com/Dnyandip26/graphrag-inference-hackathon"
 demo_url: "https://drive.google.com/file/d/1YsMrSNNMhGaDU-yj10-ymlqP_cRa9qHk/view?usp=drive_link"
+live_url: "https://graphrag-inference-hackathon-fhzu8rjhappmv5he2zpkmcm.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:42+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Our project is a GraphRAG-based inference system developed for the TigerGraph GraphRAG Inference Hackathon. It compares three pipelines: LLM Only, Basic RAG, and GraphRAG using knowledge graph traversal. The system uses FAISS vector search, entity extraction, and multi-hop reasoning to retrieve highly relevant context efficiently. We built an interactive Streamlit dashboard to compare token usage, latency, and response quality side-by-side. Using a Wikipedia-based dataset with 2.1M tokens and a knowledge graph of 180 nodes and 22K+ relationships, GraphRAG achieved 40–60% token reduction compared to Basic RAG. The project demonstrates how graph-powered retrieval can make LLM inference faster, smarter, and more cost-efficient.

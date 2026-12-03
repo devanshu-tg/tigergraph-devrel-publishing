@@ -5,10 +5,11 @@ title: "FinGuard IIT Hackathon"
 round: null
 repo_url: "https://github.com/RJDEVMAN/FinGuard_IIT_Hackathon"
 demo_url: "https://www.youtube.com/watch?v=w__DSKoYtUs"
+live_url: "https://finguardiithackathon-mzkcmrbcyglhhesizdrt5e.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:31+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

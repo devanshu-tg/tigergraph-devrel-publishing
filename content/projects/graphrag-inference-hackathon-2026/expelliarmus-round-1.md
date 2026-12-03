@@ -5,10 +5,11 @@ title: "PharmaIntel: GraphRAG‑Powered Inference Benchmark on Indian Pharmaceut
 round: "Round 1"
 repo_url: "https://github.com/sachithags/graphrag-inference-hackathon/"
 demo_url: null
+live_url: "https://replica-enviable-outdated.ngrok-free.dev"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 We built a three‑pipeline benchmark (LLM‑Only, Basic RAG with ChromaDB + MiniLM, and GraphRAG using TigerGraph Savanna) over a 2M+ token corpus of Wikipedia medical articles and CDSCO‑style Indian pharma triples. An interactive Streamlit dashboard compares token consumption, latency, cost, and accuracy metrics side‑by‑side. The project includes(main features):  an ROI cost projector, a hallucination resistance score, and a visual graph‑traversal explainability panel showing exactly how GraphRAG reasoned to each answer. Our results prove that GraphRAG delivers 60‑75% token reduction while maintaining higher factual accuracy than Basic RAG on multi‑hop medical questions.

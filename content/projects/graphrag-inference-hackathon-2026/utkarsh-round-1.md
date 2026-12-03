@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark: Multi-Hop Reasoning on TigerGraph Cloud"
 round: "Round 1"
 repo_url: "https://github.com/UtkarshArjariya/TigerGraph-RAG"
 demo_url: "https://youtu.be/Gij6nJmSqEI"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A live 3-pipeline benchmark — LLM-Only, Basic RAG, and TigerGraph GraphRAG — measuring accuracy, latency, and cost on 4 multi-hop QA datasets, with all data and entity graph hosted on TigerGraph Cloud.

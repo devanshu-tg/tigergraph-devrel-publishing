@@ -5,10 +5,11 @@ title: "SanctionTrace: Graph-Grounded AML Compliance Copilot"
 round: "Round 1"
 repo_url: "https://github.com/AMSecretAgent/sanctiontrace"
 demo_url: "https://drive.google.com/file/d/15T0_BNO0UuPUVRALNY6rW30HWJro-kev/view?usp=sharing"
+live_url: "https://sanctiontrace.netlify.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An anti-money-laundering (AML) compliance copilot built on TigerGraph GraphRAG. Drop in a transaction, an entity name, or a free-text scenario; in 20 seconds, get back a SAR-ready case file with OFAC sanctions screening, multi-hop graph reasoning, regulatory citations from FinCEN/BSA/FATF sources, a risk score with explainable signals, and a draft SAR narrative an analyst can edit.

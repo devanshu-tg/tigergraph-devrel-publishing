@@ -5,10 +5,11 @@ title: "AgentNinja"
 round: "Round 1"
 repo_url: "https://github.com/Dhruvpandey1476/Agentic-GraphRAG"
 demo_url: "https://www.loom.com/share/174229663586435eb8b5a59b00c2b8be"
+live_url: "https://agentic-graphrag-site.vercel.app/dashboard/index.html"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Description

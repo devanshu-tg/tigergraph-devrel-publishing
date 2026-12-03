@@ -5,10 +5,11 @@ title: "Project Description"
 round: "Round 1"
 repo_url: "https://github.com/Abhishekgl08/agentic-graphrag-tigergraph.git"
 demo_url: "https://drive.google.com/file/d/1zQ-EL6LUYwUDFZxUkaB3sEIPZcYuqQCV/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An enterprise-grade Autonomous Agentic GraphRAG system designed for complex multi-document investigation over Olympic domain knowledge graphs. Deploys a 4-Agent Autonomous Control Loop (QueryRouterAgent -> GraphTraversalAgent -> HybridFusionAgent -> AnswerGenerationAgent) integrated with TigerGraph Savanna GSQL DB and decorated with Langfuse Cloud Observability Tracing. 

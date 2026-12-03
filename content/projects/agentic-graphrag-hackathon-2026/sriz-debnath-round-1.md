@@ -5,10 +5,11 @@ title: "GRIP"
 round: "Round 1"
 repo_url: "https://github.com/Srizdebnath/graphrag-protocol"
 demo_url: "https://x.com/Srizdebnath/status/2101937655575691331?s=20"
+live_url: "https://graphrag-protocol.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:48+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GRIP is the open RFC standard, high-performance MCP server, and universal execution layer connecting any AI agent to any Graph database with strict type safety, cryptographic provenance, and sub-second multi-hop traversal.

@@ -5,10 +5,11 @@ title: "TigerGraph Agentic GraphRAG"
 round: "Round 1"
 repo_url: "https://github.com/Sudeshnakalluri/TigerGraph-Agentic-GraphRAG/"
 demo_url: "https://drive.google.com/file/d/1BEzTX26lQCT3s0f4THamXF6Ivtg45zOh/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 TigerGraph Agentic GraphRAG - TigerGraph Agentic GraphRAG is an autonomous question-answering system built on an Olympic Knowledge Graph that determines whether a query requires an AI agent or a simple lookup. It compares Standard RAG, fixed GraphRAG, and an autonomous multi-tool agent, using an intelligent router to answer direct lookups with low-latency search while deploying multi-hop graph traversals, temporal reasoning, and aggregations for complex analytical questions. The project includes full TigerGraph integration, an empirical benchmark harness, and an interactive metrics dashboard.

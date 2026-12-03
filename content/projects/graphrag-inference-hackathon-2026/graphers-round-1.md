@@ -5,10 +5,11 @@ title: "GraphRAG vs Basic RAG: Token Efficiency Benchmark on 29 Classic Novels"
 round: "Round 1"
 repo_url: "https://github.com/MrEinsteinE/graphrag-inference-hackathon"
 demo_url: "https://drive.google.com/file/d/1jK851LTLJK5aT8xTtXY5Ny80RaE1H_kM/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A side-by-side benchmark of three LLM inference pipelines — LLM-only, Basic RAG (Chroma + MiniLM), and TigerGraph GraphRAG — on 29 Project Gutenberg novels (~4.1M tokens).

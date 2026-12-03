@@ -5,10 +5,11 @@ title: "Web Accessibility Auditor"
 round: null
 repo_url: "https://github.com/Srijato-05/Web_Accessibility_Auditor"
 demo_url: "https://drive.google.com/drive/folders/1JxGJSnVo_vbxzYpOQMyhoMEfKPk35lnW?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:17:52+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## How the team used TigerGraph

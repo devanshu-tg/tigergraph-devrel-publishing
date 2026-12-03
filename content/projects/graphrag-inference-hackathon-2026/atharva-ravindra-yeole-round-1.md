@@ -5,10 +5,11 @@ title: "Medical GraphRAG Benchmarking System for Clinical Query Optimisation"
 round: "Round 1"
 repo_url: "https://github.com/AtharvaX05/Medical-GraphRAG"
 demo_url: "https://drive.google.com/file/d/1uWjGyc17wrZxZ0URvCYSyK-GlYbH0gpP/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Developed a comparative benchmarking platform to evaluate LLM-Only, Basic RAG, and GraphRAG pipelines for clinical query answering. The system measures token efficiency, latency, cost, and response quality using metrics such as BERTScore F1 and LLM-as-a-Judge evaluation. GraphRAG demonstrated superior performance through optimized graph-based retrieval and condensed contextual reasoning.

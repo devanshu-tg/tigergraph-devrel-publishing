@@ -5,10 +5,11 @@ title: "MENTAT: Adaptive Evidence-Grounded Intelligence with RAG, GraphRAG & Age
 round: "Round 1"
 repo_url: "https://github.com/Sandeep-Sarkar-13/BizGenius_TigerGraph"
 demo_url: null
+live_url: "https://www.cybertechsmart.com"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:19:48+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Description

@@ -5,10 +5,11 @@ title: "GraphRAG_V2"
 round: "Round 3"
 repo_url: "https://github.com/KUMARAGURU-V-S/GARG-Round-3"
 demo_url: "https://drive.google.com/file/d/1dZ8fXUNoVbvTFjTjIdgHGkZzRR8XwuYR/view?usp=sharing"
+live_url: "https://garg-round-3.vercel.app/"
 placement: "3rd place – Round 3"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 GraphRAG_V2 — TigerGraph GraphRAG Hackathon, Round 3 (Generalizable Context Optimization Challenge)

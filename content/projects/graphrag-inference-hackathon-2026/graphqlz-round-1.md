@@ -5,10 +5,11 @@ title: "GraphRAG Benchmark"
 round: "Round 1"
 repo_url: "https://github.com/Mayank-iitj/graphRAG"
 demo_url: "https://drive.google.com/file/d/1K--JUQSyo4uzvsY6ETr2OZoudk7yIrBl/view?usp=sharing"
+live_url: "https://graph-rag-beige.vercel.app"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Benchmark results

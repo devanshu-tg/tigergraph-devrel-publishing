@@ -5,10 +5,11 @@ title: "TigerGraph × Gemini: Olympic Agentic GraphRAG & Pareto-Optimal Architec
 round: "Round 1"
 repo_url: "https://github.com/tusharkkp/TigerGraph_GraphRAG-Hackathon"
 demo_url: "https://www.youtube.com/playlist?list=PLU9D7TVbh7zg"
+live_url: "https://tigergraphgraphrag-hackathon.streamlit.app/"
 placement: "Top 25 – Round 1"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:57+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A production-grade, empirical benchmark comparing three question-answering paradigms on a 2,951-document Olympic corpus hosted natively in TigerGraph Savanna Cloud:

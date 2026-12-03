@@ -5,10 +5,11 @@ title: "GraphRAG vs Basic RAG vs LLM-only on U.S. Case Law"
 round: "Round 2"
 repo_url: "https://github.com/maithili39/graphrag"
 demo_url: "https://drive.google.com/file/d/1B-jvhxadNEpiuzeKnLaJARJd4LK_u_-C/view?usp=drive_link"
+live_url: "https://graphrag-dashboard.vercel.app"
 placement: "1st place – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:30:07+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 Legal questions are naturally multi-hop: a doctrine originates in case A, is applied in case B, and is distinguished in case C — connected by real citations. We built a knowledge graph of 63,632 U.S. court opinions (117.5M tokens, Gemini-verified) in TigerGraph, with 9,632 real citation edges (CITES) and 1,413 courts (DECIDED_BY), and compared three pipelines on 55 multi-hop questions built from actual in-corpus citation chains: LLM-only (no retrieval), Basic RAG (FAISS flat similarity over 500K chunks), and GraphRAG (live GSQL multi-hop traversal over citation edges).

@@ -5,10 +5,11 @@ title: "RAGNEX – From Retrieval to Autonomous Investigation"
 round: "Round 1"
 repo_url: "https://github.com/Jahnavi-DS/RAGNEX"
 demo_url: "https://youtu.be/yKGbV2AFAWQ"
+live_url: "https://ragnex.onrender.com/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 RAGNEX is an Agentic GraphRAG system that compares three approaches: traditional RAG, GraphRAG, and Agentic GraphRAG. It retrieves relevant documents, connects information through a knowledge graph using TigerGraph, and autonomously investigates complex questions using tools, evidence evaluation, and adaptive reasoning. The system measures retrieval quality, graph evidence, latency, token usage, confidence, and investigation steps to demonstrate when simple RAG is sufficient and when graph-based or autonomous investigation provides additional value.

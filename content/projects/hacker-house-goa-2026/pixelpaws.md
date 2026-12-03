@@ -5,10 +5,11 @@ title: "Hhgoa Tigergraph"
 round: null
 repo_url: "https://github.com/MONSTERBOY110/hhgoa-tigergraph"
 demo_url: "https://youtu.be/LYtYQ4srAww?si=utniVLLM2YmRiaqd"
+live_url: "https://monsterboy110.github.io/hhgoa-tigergraph/site/"
 placement: "Selected for Hacker House Goa"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:58+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details

@@ -101,7 +101,8 @@ id: "prj_a81xz3"
 team: "Node Ninjas"
 title: "FraudLens: Real-time Fraud Ring Detection"
 repo_url: "https://github.com/node-ninjas/fraudlens"
-demo_url: "https://fraudlens-demo.vercel.app"   # or null
+demo_url: "https://youtu.be/abc123"            # demo video, or null
+live_url: "https://fraudlens-demo.vercel.app"   # the running app, or null
 placement: "Winner"                              # or null
 prize: "$3,000 + TigerGraph Cloud credits"       # or null
 image_url: "/images/projects/fraudlens.svg"      # or null

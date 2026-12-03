@@ -5,10 +5,11 @@ title: "NitiGrpah -> GraphRAG for Indian govt scheme eligibility"
 round: "Round 1"
 repo_url: "https://github.com/mehak2006/gov-graphrag"
 demo_url: "https://drive.google.com/drive/folders/1GmToFHBa3wYt8-1bPRFQNSFgP8nCMW5d?usp=sharing"
+live_url: "https://gov-graphrag-lkecf8g5q5p6xemhicltec.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

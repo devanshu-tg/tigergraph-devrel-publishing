@@ -5,10 +5,11 @@ title: "Agentic GraphRAG — Autonomous Investigation & Benchmarking"
 round: "Round 1"
 repo_url: "https://github.com/vikasreddy11/hackathon.git"
 demo_url: "https://drive.google.com/file/d/1Y--FxJ5eZmpgELPXD64C1kPOWpgxHVdp/view?usp=drive_link"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 This project builds and benchmarks three approaches for complex factual and multi-hop question answering:

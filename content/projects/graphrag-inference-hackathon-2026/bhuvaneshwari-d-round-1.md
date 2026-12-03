@@ -5,10 +5,11 @@ title: "CyberGraph RAG"
 round: "Round 1"
 repo_url: "https://github.com/bhuvi-d/CyberGraph"
 demo_url: "https://drive.google.com/file/d/1JU0CljWylGltKmSKbguGVRhIQ8GYVKgT/view?usp=sharing"
+live_url: "https://cybergraph-rag-915854891523.us-central1.run.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 CyberGraph RAG :  Cybersecurity Threat Intelligence Benchmarking Platform( With TigerGraph and Gemini )

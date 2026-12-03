@@ -5,10 +5,11 @@ title: "GraphRAG Finance Benchmark — Knowledge-Graph Retrieval on Real SEC Fil
 round: "Round 1, Round 2"
 repo_url: "https://github.com/AayushG10/graprag-evaluation-piplines/tree/main"
 demo_url: "https://drive.google.com/file/d/1wfW6f-VMLo-xHnAYV4dAZFde7gIcIafD/view?usp=sharing"
+live_url: null
 placement: "Finalist – Round 2"
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:38:11+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 A live, reproducible benchmark that measures exactly how much a TigerGraph knowledge graph reduces LLM cost versus traditional retrieval — on real financial data. The same question is run through three pipelines in parallel (same model, only retrieval differs): LLM-only, Basic RAG (FAISS vector search), and GraphRAG (TigerGraph multi-hop traversal). Each answer is scored against hand-written reference answers using BERTScore (roberta-large) and an LLM judge.

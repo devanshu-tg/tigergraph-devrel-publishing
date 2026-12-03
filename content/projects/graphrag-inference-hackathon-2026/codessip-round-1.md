@@ -5,10 +5,11 @@ title: "ECEGraphAI: A Token-Efficient GraphRAG Learning Assistant"
 round: "Round 1"
 repo_url: "https://github.com/Soham-technovation/ECE-GraphRAG-Hackathon"
 demo_url: "https://youtu.be/YUxIR_VoZ6M"
+live_url: "https://soham-technovation-ece-graphrag-hackathon-app-g0peip.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ECEGraphAI is a GraphRAG-based educational assistant designed for Electronics and

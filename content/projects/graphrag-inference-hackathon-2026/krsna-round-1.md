@@ -5,10 +5,11 @@ title: "LogiGraph: The Supply Chain Ripple Effect Analyzer"
 round: "Round 1"
 repo_url: "https://github.com/Sai-Emani25/LogiGraph"
 demo_url: "https://youtu.be/3I4aDZPc_7c"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Benchmark results

@@ -5,10 +5,11 @@ title: "Agentic GraphRAG for Olympic Event Investigation: When Does Reasoning Be
 round: "Round 1"
 repo_url: "https://github.com/vinu225/Agentic_graph_rag"
 demo_url: "https://drive.google.com/file/d/17hfNLc20OKX1oPGwW0RFhE7FwcgQCp1S/view?usp=sharing'"
+live_url: "https://agentic-graph-rag.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 We built and benchmarked three complete retrieval architectures — Plain RAG, GraphRAG, and autonomous Agentic GraphRAG — on the same 100 Olympic Games questions**, directly investigating the hackathon’s core question: when does agentic reasoning actually outperform simpler retrieval?

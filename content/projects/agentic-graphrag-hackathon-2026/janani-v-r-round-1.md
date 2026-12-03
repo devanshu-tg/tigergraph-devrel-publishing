@@ -5,10 +5,11 @@ title: "OlympiForge AI"
 round: "Round 1"
 repo_url: "https://github.com/jananirajan23/OlympiForge-AI.git"
 demo_url: "https://drive.google.com/file/d/1Ig8RTOd_R36xVhnGmPSVl1EKUfY_2Ssh/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 OlympiForge AI - An agentic GraphRAG system that autonomously investigates complex Olympic data by combining semantic search, knowledge-graph reasoning, multi-hop traversal, and evidence verification to deliver accurate, context-aware answers.

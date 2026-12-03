@@ -5,10 +5,11 @@ title: "CampusMind AI — GraphRAG Powered College Knowledge Assistant"
 round: "Round 1"
 repo_url: "https://github.com/pranish2208/CampusMind-GraphRAG.git"
 demo_url: null
+live_url: "https://campusmind-graphrag.streamlit.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:29+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 CampusMind AI is an intelligent assistant that compares LLM-only, Basic RAG, and GraphRAG pipelines for answering college-related queries. The system uses knowledge graphs to improve multi-hop reasoning, reduce token usage, lower hallucinations, and provide more accurate responses.

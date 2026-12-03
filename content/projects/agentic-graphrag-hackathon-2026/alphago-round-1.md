@@ -5,10 +5,11 @@ title: "Agentic GraphRAG on TigerGraph"
 round: "Round 1"
 repo_url: "https://github.com/rohanjain1648/Agentic-GraphRAG-on-TigerGraph"
 demo_url: "https://drive.google.com/drive/folders/1wHvOI5ScdxhVphiwOGXKITcK8uTrd7qs?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:47+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 An agentic investigation system built for the TigerGraph Agentic GraphRAG Hackathon. It answers every question in the hackathon's Olympics Wikipedia corpus three different ways — a plain RAG baseline, a fixed-sequence GraphRAG pipeline, and an adaptive Agentic GraphRAG pipeline — and benchmarks all three head-to-head on accuracy, evidence completeness, and token cost, so it's clear exactly where the extra agentic machinery earns its keep and where it's wasted spend.

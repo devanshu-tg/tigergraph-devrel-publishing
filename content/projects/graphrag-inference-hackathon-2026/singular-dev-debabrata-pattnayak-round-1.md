@@ -5,10 +5,11 @@ title: "Dependency-risk-analyzer"
 round: "Round 1"
 repo_url: "https://github.com/debaa98/Dependency-risk-analyzer"
 demo_url: "https://github.com/debaa98/Dependency-risk-analyzer"
+live_url: "https://dependency-risk-analyzer.vercel.app/"
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:18:30+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Dataset

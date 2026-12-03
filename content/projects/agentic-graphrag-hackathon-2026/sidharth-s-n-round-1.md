@@ -5,10 +5,11 @@ title: "GraphRAG Tiger"
 round: "Round 1"
 repo_url: "https://github.com/sudoCommit/graphRAG-tiger"
 demo_url: "https://drive.google.com/file/d/1s8o96YGhDEOQZWwkcRPkiA_i9O2lMten/view?usp=sharing"
+live_url: null
 placement: null
 prize: null
 image_url: null
-updated_at: "2026-10-14T19:20:44+05:30"
+updated_at: "2026-12-03T23:01:38+05:30"
 ---
 
 ## Details
